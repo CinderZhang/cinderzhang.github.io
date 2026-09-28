@@ -1,34 +1,26 @@
-# DRIVER Framework
+# Cinder Zhang — personal website
 
-AI-integrated finance education by Dr. Cinder Zhang.
+Static personal homepage at [cinderzhang.github.io](https://cinderzhang.github.io/).
 
-## What
+The homepage organizes teaching materials, research, writing, and public projects.
+Edit `index.html` for content and `home.css` for its responsive layout. The older
+DRIVER pages retain their separate `styles.css`; their URLs remain available.
 
-Six-stage pedagogical framework for finance education:
-- **D**efine & Discover - Frame problems systematically
-- **R**epresent - Visualize logic and cash flows
-- **I**mplement - Code solutions with Python
-- **V**alidate - Verify using multiple methods
-- **E**volve - Recognize patterns
-- **R**eflect - Extract principles
+There is no build step or runtime dependency. Preview with any static HTTP server.
+GitHub Pages publishes the `master` branch. Review changes on a branch before
+merging to that publishing branch.
 
-## Textbooks
+## Content sources
 
-- [Financial Management](https://cinderzhang.github.io/DRIVER-FinancialManagement)
-- [Financial Modeling](https://cinderzhang.github.io/DRIVER-FinancialModeling)
-- [Essentials of Investment](https://cinderzhang.github.io/DRIVER-EssentialsofInvestment)
-- [Investment In-Depth](https://cinderzhang.github.io/DRIVER-Investment-in-depth)
+The homepage is a generated public summary of the linked source materials, edited
+for this audience. Those sources govern titles, claims, and availability:
 
-## Links
+- Identity: [Purdue faculty profile](https://www.business.purdue.edu/faculty/home.php?username=zhan6028).
+- Teaching and textbooks: the respective course and book destinations linked in `index.html`.
+- Research: publisher records linked by DOI beside each publication.
+- Philosophy and writing: the original Substack essays linked beside each summary.
+- Projects: the public repositories linked beside each description.
 
-- Website: [cinderzhang.github.io](https://cinderzhang.github.io)
-- For Educators: [cinderzhang.github.io/for-educators.html](https://cinderzhang.github.io/for-educators.html)
-- Presentations: [DRIVER-Presentations](https://github.com/CinderZhang/DRIVER-Presentations)
-
-## Status
-
-DRIVER APP in development (Fall 2025).
-
----
-
-© Cinder Zhang. All rights reserved.
+Verify changes against those sources. Do not infer publication status, course
+requirements, or product availability from an old biography. Keep private contact
+details, student records, and unpublished institutional plans out of this repository.

@@ -1,447 +1,105 @@
 <!DOCTYPE html>
 <html lang="en">
+<!-- Generated public summary; source and maintenance guidance: README.md#content-sources. -->
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DRIVER Framework - AI-Integrated Finance Textbooks | Dr. Cinder Zhang</title>
-    
-    <!-- SEO Meta Tags -->
-    <meta name="description" content="AI-integrated finance textbooks using the DRIVER framework. Learn financial management, modeling, and investment with Python and AI. Created by Dr. Cinder Zhang for modern finance education.">
-    <meta name="keywords" content="DRIVER framework, AI finance education, free finance textbooks, Python financial modeling, AI integrated textbooks, Cinder Zhang, financial management with AI, investment textbook Python">
-    <meta name="author" content="Dr. Cinder Zhang">
-    <link rel="canonical" href="https://cinderzhang.github.io/">
-    
-    <!-- Open Graph / Social Media -->
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="DRIVER Framework - AI-Integrated Finance Education">
-    <meta property="og:description" content="AI-integrated finance textbooks using the DRIVER framework. Build cognitive strength through strategic AI collaboration.">
-    <meta property="og:image" content="https://cinderzhang.github.io/images/driver-social-preview.png">
-    <meta property="og:url" content="https://cinderzhang.github.io/">
-    <meta property="og:site_name" content="DRIVER Finance Education">
-    
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="DRIVER Framework - Free AI Finance Textbooks">
-    <meta name="twitter:description" content="Transform finance education with AI. Free textbooks using the DRIVER framework.">
-    <meta name="twitter:image" content="https://cinderzhang.github.io/images/driver-social-preview.png">
-    
-    <!-- Structured Data / Schema.org -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "EducationalOrganization",
-        "@id": "https://cinderzhang.github.io/#organization",
-        "name": "DRIVER Finance Education",
-        "url": "https://cinderzhang.github.io/",
-        "logo": "https://cinderzhang.github.io/images/driver-logo.png",
-        "founder": {
-            "@type": "Person",
-            "name": "Dr. Cinder Zhang",
-            "jobTitle": "AI Finance Education Pioneer",
-            "url": "https://cinderzhang.github.io/"
-        },
-        "description": "Educational platform providing free AI-integrated finance textbooks using the DRIVER framework",
-        "sameAs": [
-            "https://github.com/CinderZhang",
-            "https://www.linkedin.com/in/cinderzhang"
-        ]
-    }
-    </script>
-    
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "CreativeWork",
-        "@id": "https://cinderzhang.github.io/#driver-framework",
-        "name": "DRIVER Framework",
-        "creator": {
-            "@type": "Person",
-            "name": "Dr. Cinder Zhang"
-        },
-        "description": "A pedagogical framework for integrating AI into finance education: Define & Discover, Represent, Implement, Validate, Evolve, Reflect",
-        "keywords": "DRIVER framework, AI education, finance pedagogy",
-        "educationalLevel": "University",
-        "learningResourceType": "Textbook"
-    }
-    </script>
-    
-    <!-- Book Structured Data -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "Book",
-        "name": "DRIVER: Financial Management",
-        "author": {
-            "@type": "Person",
-            "name": "Dr. Cinder Zhang"
-        },
-        "url": "https://cinderzhang.github.io/DRIVER-FinancialManagement",
-        "workExample": {
-            "@type": "Book",
-            "isbn": "N/A",
-            "bookFormat": "https://schema.org/EBook",
-            "potentialAction": {
-                "@type": "ReadAction",
-                "target": {
-                    "@type": "EntryPoint",
-                    "urlTemplate": "https://cinderzhang.github.io/DRIVER-FinancialManagement"
-                }
-            }
-        },
-        "aggregateRating": {
-            "@type": "AggregateRating",
-            "ratingValue": "5",
-            "reviewCount": "1"
-        },
-        "offers": {
-            "@type": "Offer",
-            "price": "0",
-            "priceCurrency": "USD",
-            "availability": "https://schema.org/InStock"
-        }
-    }
-    </script>
-    
-    <!-- FAQ Schema -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": [{
-            "@type": "Question",
-            "name": "What is the DRIVER Framework?",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "DRIVER is a pedagogical framework for integrating AI into finance education. It stands for Define & Discover, Represent, Implement, Validate, Evolve, and Reflect - a systematic approach to learning finance with AI as a thinking partner."
-            }
-        }, {
-            "@type": "Question",
-            "name": "Are the DRIVER textbooks really free?",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes, all DRIVER textbooks are completely free and open-source. They are hosted on GitHub Pages and available to anyone for educational purposes."
-            }
-        }, {
-            "@type": "Question",
-            "name": "How does DRIVER integrate AI into finance education?",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "DRIVER integrates AI throughout the learning process, not as a replacement for thinking but as a cognitive amplifier. Students learn to validate AI outputs, implement solutions in Python, and develop critical thinking skills essential for modern finance careers."
-            }
-        }]
-    }
-    </script>
-    
-    <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
-    
-    <!-- Audience Toggle Styles -->
-    <style>
-        .audience-toggle {
-            position: fixed;
-            top: 20px;
-            right: 20px;
-            background: rgba(255,255,255,0.95);
-            padding: 10px;
-            border-radius: 50px;
-            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
-            z-index: 1000;
-            backdrop-filter: blur(10px);
-        }
-        
-        .audience-btn {
-            padding: 10px 20px;
-            margin: 0 5px;
-            border-radius: 25px;
-            text-decoration: none;
-            transition: all 0.3s ease;
-            font-weight: 500;
-            background: #333;
-            color: white;
-        }
-        
-        .audience-btn:hover {
-            transform: scale(1.05);
-            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
-        }
-        
-        @media (max-width: 768px) {
-            .audience-toggle {
-                top: 10px;
-                right: 10px;
-                padding: 5px;
-            }
-            
-            .audience-btn {
-                padding: 8px 15px;
-                font-size: 0.9em;
-            }
-        }
-    </style>
-    
-    <!-- Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-L4ECYP90Q4"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-L4ECYP90Q4');
-    </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cinder Zhang | Finance, AI &amp; Education</title>
+  <meta name="description" content="Cinder Zhang — AI finance faculty at Purdue University. Explore teaching materials, finance research, essays on learning with AI, and open-source projects.">
+  <link rel="canonical" href="https://cinderzhang.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Cinder Zhang | Finance, AI &amp; Education">
+  <meta property="og:description" content="Teaching, research, writing, and building at the intersection of finance and AI.">
+  <meta property="og:url" content="https://cinderzhang.github.io/">
+  <meta name="twitter:card" content="summary">
+  <link rel="stylesheet" href="home.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"Cinder Zhang","alternateName":"Xinde Zhang","url":"https://cinderzhang.github.io/","sameAs":["https://github.com/CinderZhang","https://www.linkedin.com/in/cinder-zhang","https://cinderzhang.substack.com/"]}
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-L4ECYP90Q4"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-L4ECYP90Q4');</script>
 </head>
 <body>
-    <div class="background-animation"></div>
-    
-    <header>
-        <nav class="main-nav">
-            <div class="container nav-container">
-                <div class="nav-left">
-                    <a href="#home" class="nav-brand">🚀 DRIVER Framework</a>
-                </div>
-                <div class="nav-right">
-                    <a href="#books" class="nav-link">Textbooks</a>
-                    <a href="for-educators.html" class="nav-link">For Educators</a>
-                    <a href="#resources" class="nav-link">Resources</a>
-                    <a href="why-driver.html" class="nav-link highlight">Why DRIVER?</a>
-                </div>
-            </div>
-        </nav>
-        <div class="container hero-section" id="home">
-            <h1 class="glitch-text" data-text="Dr. Cinder Zhang"><a href="https://www.linkedin.com/in/cinder-zhang" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none;">Dr. Cinder Zhang</a></h1>
-            <p class="subtitle">AI Finance Education Pioneer</p>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="home">
+    <a class="wordmark" href="#home">Cinder Zhang<span class="wordmark-dot">.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#teaching">Teaching</a><a href="#research">Research</a><a href="#writing">Writing</a><a href="#projects">Projects</a><a href="#about">About</a>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="intro-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Finance · AI · Education</p>
+        <h1 id="intro-title">A life of learning.<br>A practice of <em>building.</em></h1>
+        <p class="intro">I’m Cinder Zhang. I teach finance at Purdue, study how information moves through financial markets, and build with AI.</p>
+        <p class="hero-note">Across my teaching and writing, I keep returning to one question: what do we come to understand as AI helps us do more?</p>
+        <a class="button" href="#teaching">Explore my work <span aria-hidden="true">↓</span></a>
+        <a class="text-link" href="https://cinderzhang.substack.com/">Read my essays <span aria-hidden="true">↗</span></a>
+      </div>
+      <aside class="directory" aria-label="Explore by interest">
+        <p class="eyebrow">Find your way</p>
+        <a href="#teaching"><span class="directory-number">01</span><span><strong>Learn &amp; teach</strong><small>Courses, textbooks &amp; tutorials</small></span><span aria-hidden="true">↗</span></a>
+        <a href="#research"><span class="directory-number">02</span><span><strong>Explore the research</strong><small>Financial markets &amp; information</small></span><span aria-hidden="true">↗</span></a>
+        <a href="#writing"><span class="directory-number">03</span><span><strong>Read &amp; reflect</strong><small>Essays in English &amp; 中文</small></span><span aria-hidden="true">↗</span></a>
+        <a href="#projects"><span class="directory-number">04</span><span><strong>Build something</strong><small>Open-source tools &amp; experiments</small></span><span aria-hidden="true">↗</span></a>
+        <p class="directory-foot">AI Finance Faculty<br>Daniels School of Business, Purdue University</p>
+      </aside>
+    </section>
+
+    <section class="section" id="teaching" aria-labelledby="teaching-title">
+      <div class="section-heading"><div><p class="eyebrow">01 / Teaching &amp; learning</p><h2 id="teaching-title">Finance, put into practice.</h2></div><p>Materials for students learning to work with data and AI, and educators bringing that work into their classrooms.</p></div>
+      <div class="teaching-layout">
+        <div>
+          <h3 class="group-title">Courses &amp; tutorials</h3>
+          <a class="resource-row" href="https://github.com/CinderZhang/FIN43900-Fall2026"><span><span class="label">Fall 2026 · Purdue</span><strong>AI in Finance</strong><span>FIN 43900 · Readings, slides, and hands-on work.</span></span><span aria-hidden="true">↗</span></a>
+          <a class="resource-row" href="https://cinderzhang.github.io/DRIVER-InternationalFinance/"><span><span class="label">Purdue</span><strong>International Financial Management</strong><span>MGMT 41500 · Public lecture slides.</span></span><span aria-hidden="true">↗</span></a>
+          <a class="resource-row" href="https://github.com/CinderZhang/DataAnalytics"><span><span class="label">Course materials</span><strong>Financial Data Analytics</strong><span>Explore finance through data and code.</span></span><span aria-hidden="true">↗</span></a>
+          <a class="resource-row" href="https://youtu.be/O4PeC2PqwRY"><span><span class="label">Watch &amp; build</span><strong>Pro-Forma Valuation with AI</strong><span>Build a base case, then examine its assumptions.</span></span><span aria-hidden="true">↗</span></a>
         </div>
-    </header>
-
-    <main class="container">
-        <section class="intro">
-            <div class="card glass">
-                <div class="card-content">
-                    <h2>🚗 Your Owner's Manual for AI in Finance</h2>
-                    <blockquote class="tesla-quote">
-                        <p><strong>"When you get a Tesla, it comes with incredible technology—Autopilot, self-parking, smart navigation. But to truly enjoy it, you need the owner's manual to understand all the features and how to use them effectively."</strong></p>
-                        <p><strong>DRIVER is that owner's manual for AI in finance.</strong> It shows you, step-by-step, how to harness this incredible power to transform your work, whether you're just starting out or you're a seasoned professional.</p>
-                    </blockquote>
-
-                    <p>I'm Dr. Cinder Zhang, creator of the <strong>DRIVER Framework</strong>—your GPS for navigating AI in finance. You input where you want to go, it shows you the best route, guides you turn-by-turn, and helps you avoid traffic jams. No stress, no getting lost—just smooth navigation to your destination.</p>
-
-                    <div class="value-proposition">
-                        <h3>🎯 The Power You'll Unlock:</h3>
-                        <div class="power-grid">
-                            <div class="power-item">
-                                <i class="fas fa-clock"></i>
-                                <strong>Save Hours Every Week</strong>
-                                <p>Stop googling "how to make AI do X"—follow proven workflows</p>
-                            </div>
-                            <div class="power-item">
-                                <i class="fas fa-chart-line"></i>
-                                <strong>Produce Exceptional Analysis</strong>
-                                <p>Best practices lead to better outputs, systematically</p>
-                            </div>
-                            <div class="power-item">
-                                <i class="fas fa-rocket"></i>
-                                <strong>Advance Your Career</strong>
-                                <p>Stand out with systematic AI skills employers desperately need</p>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="urgency-callout">
-                        <h3>🎓 Different Drivers, Same Destination: Excellence</h3>
-
-                        <div class="audience-messages">
-                            <div class="audience-card">
-                                <h4>🚘 For Beginners: Your Learner's Permit</h4>
-                                <p>Everyone starts somewhere. DRIVER is like having a patient driving instructor beside you. We'll start in the parking lot with basics, then quiet streets, and before you know it, you'll be confidently navigating complex financial analysis with AI.</p>
-                            </div>
-
-                            <div class="audience-card">
-                                <h4>🏎️ For Finance Professionals: Your Performance Upgrade</h4>
-                                <p>You already know how to drive—you're excellent at it. DRIVER is like upgrading from your reliable sedan to a Tesla Model S. All your skills transfer, but now you have Autopilot, instant acceleration, and features you didn't know were possible.</p>
-                            </div>
-
-                            <div class="audience-card">
-                                <h4>🚗 For Organizations: Your Fleet Management System</h4>
-                                <p>When your company gets a fleet of Teslas, you don't just hand out keys and hope for the best. DRIVER provides the systematic approach for your AI-powered finance team—ensuring everyone knows how to use the technology effectively.</p>
-                            </div>
-                        </div>
-
-                        <div class="stats-row">
-                            <div class="stat-item">
-                                <span class="stat-number">40%</span>
-                                <span class="stat-label">Faster Career Growth</span>
-                            </div>
-                            <div class="stat-item">
-                                <span class="stat-number">100%</span>
-                                <span class="stat-label">Open Source & Free</span>
-                            </div>
-                            <div class="stat-item">
-                                <span class="stat-number">3+</span>
-                                <span class="stat-label">Complete Textbooks</span>
-                            </div>
-                        </div>
-                        <div class="button-group">
-                            <a href="why-driver.html" class="btn primary pulse">🚀 Start Your DRIVER Journey →</a>
-                            <a href="https://github.com/CinderZhang/cinderzhang.github.io/discussions" class="btn secondary" target="_blank" rel="noopener noreferrer"><i class="fas fa-comments"></i> Join Community</a>
-                            <a href="https://www.linkedin.com/in/cinder-zhang" class="btn secondary" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin"></i> Connect</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="books" id="books">
-            <div class="card glass">
-                <div class="book-display">
-                    <div class="book-item">
-                        <div class="book-cover">
-                            <div class="cover-container">
-                                <a href="https://cinderzhang.github.io/DRIVER-FinancialManagement" class="book-link">
-                                    <img src="https://cinderzhang.github.io/DRIVER-FinancialManagement/_static/DRIVER-FinancialManagement-Cover.png" alt="Financial Management Book Cover">
-                                    <div class="glow-effect"></div>
-                                </a>
-                            </div>
-                        </div>
-                        <div class="book-info">
-                            <h3>DRIVER: Financial Management</h3>
-                            <p>A revolutionary approach to financial management education that fully integrates Python implementation and AI collaboration as core learning strategies. This textbook teaches students to systematically approach finance problems through the DRIVER Framework:</p>
-                            <ul class="driver-list">
-                                <li><strong>D</strong>iscover & Design: 📍 Set your destination—define what you want to achieve</li>
-                                <li><strong>R</strong>epresent: 🗺️ Plan your route—see the big picture before you start</li>
-                                <li><strong>I</strong>mplement: 🚗 Start driving—begin with AI as your co-pilot</li>
-                                <li><strong>V</strong>alidate: ✅ Check your progress—confirm you're on the right track</li>
-                                <li><strong>E</strong>volve: 🚀 Optimize your journey—discover shortcuts and improvements</li>
-                                <li><strong>R</strong>eflect: 💾 Save for next time—document and share what worked</li>
-                            </ul>
-                            <div class="button-group">
-                                <a href="https://cinderzhang.github.io/DRIVER-FinancialManagement" class="btn primary">Read Book</a>
-                                <a href="https://github.com/CinderZhang/cinderzhang.github.io/discussions" class="btn secondary" target="_blank" rel="noopener noreferrer"><i class="fas fa-comments"></i> Community Forum</a>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="book-item">
-                        <div class="book-cover">
-                            <div class="cover-container">
-                                <a href="https://cinderzhang.github.io/DRIVER-FinancialModeling" class="book-link">
-                                    <img src="https://cinderzhang.github.io/DRIVER-FinancialModeling/_static/Finance%20with%20AI%20Textbook%20Cover.png" alt="Financial Modeling Book Cover">
-                                    <div class="glow-effect"></div>
-                                </a>
-                            </div>
-                        </div>
-                        <div class="book-info">
-                            <h3>DRIVER: Financial Modeling</h3>
-                            <p>Master the art of financial modeling with AI-augmented techniques. This textbook empowers finance students with practical data skills for the modern workplace where technical abilities are no longer optional but essential.</p>
-                            <p>Students learn to use Python and AI as thinking amplifiers while developing systematic problem-solving approaches optimized for AI collaboration—creating a foundation for success in an industry where finance expertise combined with data analytics capabilities is increasingly in demand.</p>
-                            <div class="button-group">
-                                <a href="https://cinderzhang.github.io/DRIVER-FinancialModeling" class="btn primary">Read Book</a>
-                                <a href="https://github.com/CinderZhang/cinderzhang.github.io/discussions" class="btn secondary" target="_blank" rel="noopener noreferrer"><i class="fas fa-comments"></i> Community Forum</a>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="book-item">
-                        <div class="book-cover">
-                            <div class="cover-container">
-                                <a href="https://cinderzhang.github.io/DRIVER-EssentialsofInvestment" class="book-link">
-                                    <img src="https://cinderzhang.github.io/DRIVER-EssentialsofInvestment/_static/book_cover_small.png" alt="Essentials of Investment Book Cover">
-                                    <div class="glow-effect"></div>
-                                </a>
-                            </div>
-                        </div>
-                        <div class="book-info">
-                            <h3>DRIVER: Essentials of Investment</h3>
-                            <p>A comprehensive investment textbook that transforms how students learn portfolio theory, security valuation, and investment strategies. Using the DRIVER framework with real-world Robinhood integration, students build working investment tools while developing the systematic thinking skills essential for modern finance careers.</p>
-                            <p>This book bridges the gap between academic investment theory and practical implementation, teaching students to leverage AI as a thinking partner while maintaining the analytical rigor that distinguishes finance professionals. From portfolio optimization to tax-efficient strategies, every concept is reinforced through hands-on Python implementation.</p>
-                            <div class="button-group">
-                                <a href="https://cinderzhang.github.io/DRIVER-EssentialsofInvestment" class="btn primary">Read Book</a>
-                                <a href="https://github.com/CinderZhang/cinderzhang.github.io/discussions" class="btn secondary" target="_blank" rel="noopener noreferrer"><i class="fas fa-comments"></i> Community Forum</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="educators-section" id="educators">
-            <div class="card glass">
-                <div class="card-content">
-                    <h2>🎓 For University Leadership & Educators</h2>
-                    <blockquote class="educator-quote">
-                        <p><strong>"Your students are getting Teslas (AI tools) whether you teach them to drive or not. DRIVER ensures they graduate knowing how to use these powerful tools effectively, giving them immediate value in the job market."</strong></p>
-                    </blockquote>
-
-                    <div class="educator-benefits">
-                        <h3>🎯 Transform Your Program with DRIVER:</h3>
-                        <ul class="check-list">
-                            <li><i class="fas fa-check-circle"></i> <strong>Immediate Career Advantage:</strong> Students graduate with exactly what employers can't find elsewhere</li>
-                            <li><i class="fas fa-check-circle"></i> <strong>Systematic Excellence:</strong> Not random experimentation—proven workflows that work</li>
-                            <li><i class="fas fa-check-circle"></i> <strong>Future-Proof Skills:</strong> Framework adapts as AI evolves</li>
-                            <li><i class="fas fa-check-circle"></i> <strong>Zero Cost Implementation:</strong> All materials completely free and open-source</li>
-                        </ul>
-                    </div>
-
-                    <div class="perfect-for">
-                        <h3>💡 The Bottom Line:</h3>
-                        <p class="impact-statement">It's not about restricting AI use—it's about <strong>maximizing its value</strong>. While other programs debate whether to allow AI, your students will be mastering how to leverage it systematically for exceptional results.</p>
-                    </div>
-
-                    <p class="cta-text"><strong>Ready to lead the transformation? All resources are freely available today.</strong></p>
-                </div>
-            </div>
-        </section>
-
-        <section class="resources" id="resources">
-            <div class="card glass">
-                <div class="card-content">
-                    <h2>AI & Financial Resources</h2>
-                    <div class="resource-grid">
-                        <div class="resource-category">
-                            <h3>AI Tools</h3>
-                            <ul class="resource-list">
-                                <li><a href="https://chat.openai.com/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-robot"></i> ChatGPT</a></li>
-                                <li><a href="https://claude.ai/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-brain"></i> Claude</a></li>
-                                <li><a href="https://colab.google/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-google"></i> Google Colab</a></li>
-                                <li><a href="https://ai.google.dev/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-code"></i> Google AI Studio</a></li>
-                                <li><a href="https://www.perplexity.ai/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-magnifying-glass"></i> Perplexity</a></li>
-                            </ul>
-                        </div>
-                        
-                        <div class="resource-category">
-                            <h3>Financial Data</h3>
-                            <ul class="resource-list">
-                                <li><a href="https://fred.stlouisfed.org/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-chart-line"></i> FRED</a></li>
-                                <li><a href="https://www.wsj.com/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-newspaper"></i> Wall Street Journal</a></li>
-                                <li><a href="https://financialdatasets.ai/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-database"></i> Financialdatasets.ai</a></li>
-                                <li><a href="https://www.bloomberg.com/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-building-columns"></i> Bloomberg</a></li>
-                                <li><a href="https://finance.yahoo.com/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-chart-pie"></i> Yahoo Finance</a></li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <div class="container">
-            <p>&copy; <span id="current-year">2025</span> <a href="https://www.linkedin.com/in/cinder-zhang" target="_blank" rel="noopener noreferrer">Cinder Zhang</a> | <a href="https://github.com/CinderZhang" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> GitHub</a></p>
+        <div id="books">
+          <h3 class="group-title">The textbook shelf</h3>
+          <p class="group-note">Online materials pairing financial concepts with Python and AI.</p>
+          <a class="book" href="https://cinderzhang.github.io/DRIVER-FinancialManagement/"><span class="book-index">I</span><span><strong>Financial Management</strong><small>Start with the foundations of finance.</small></span><span aria-hidden="true">↗</span></a>
+          <a class="book" href="https://cinderzhang.github.io/DRIVER-FinancialModeling/"><span class="book-index">II</span><span><strong>Financial Modeling</strong><small>Turn financial questions into working models.</small></span><span aria-hidden="true">↗</span></a>
+          <a class="book" href="https://cinderzhang.github.io/DRIVER-EssentialsofInvestment/"><span class="book-index">III</span><span><strong>Essentials of Investment</strong><small>Study valuation, portfolios, and investment decisions.</small></span><span aria-hidden="true">↗</span></a>
         </div>
-    </footer>
+      </div>
+      <div class="teaching-philosophy" id="educators"><p class="eyebrow">For educators / The DRIVER approach</p><p>AI can help students build something they could not build before. The next question is what they can explain, question, and apply to a new problem. DRIVER gives that practice a structure; the understanding has to become their own.</p><a href="https://cinderzhang.substack.com/p/the-middle-is-for-the-machine-the">Read about the teaching approach <span aria-hidden="true">↗</span></a></div>
+    </section>
 
-    <script>
-        document.getElementById('current-year').textContent = new Date().getFullYear();
+    <section class="section" id="research" aria-labelledby="research-title">
+      <div class="section-heading"><div><p class="eyebrow">02 / Research</p><h2 id="research-title">Markets. Information. Judgment.</h2></div><p>My research spans corporate bond markets, institutional investors, and information economics, with ongoing work on AI in financial analysis.</p></div>
+      <div class="research-top"><h3 class="group-title">Selected publications</h3><a class="text-link" href="https://scholar.google.com/citations?user=BH3MwVAAAAAJ">Google Scholar <span aria-hidden="true">↗</span></a></div>
+      <article class="paper"><p class="paper-year">2020</p><div><h3><a href="https://doi.org/10.1017/S0022109019000991">Fire Sales and Impediments to Liquidity Provision in the Corporate Bond Market <span aria-hidden="true">↗</span></a></h3><p>Z. Jay Wang, Hanjiang Zhang, and Xinde Zhang</p><p class="journal">Journal of Financial and Quantitative Analysis</p></div></article>
+      <article class="paper"><p class="paper-year">2020</p><div><h3><a href="https://doi.org/10.1016/j.jcorpfin.2020.101661">The Real Effect of Partial Privatization on Corporate Innovation: Evidence from China’s Split Share Structure Reform <span aria-hidden="true">↗</span></a></h3><p>Yongxian Tan, Xuan Tian, Xinde Zhang, and Hailong Zhao</p><p class="journal">Journal of Corporate Finance</p></div></article>
+      <article class="paper"><p class="paper-year">2018</p><div><h3><a href="https://doi.org/10.1016/j.jbankfin.2018.09.006">Bond Covenants and Institutional Blockholding <span aria-hidden="true">↗</span></a></h3><p>Xinde Zhang and Simiao Zhou</p><p class="journal">Journal of Banking &amp; Finance</p></div></article>
+    </section>
 
-        // Parallax effect for glowing elements
-        document.addEventListener('mousemove', function(e) {
-            const covers = document.querySelectorAll('.cover-container');
-            const moveX = (e.clientX - window.innerWidth / 2) / 25;
-            const moveY = (e.clientY - window.innerHeight / 2) / 25;
-            
-            covers.forEach(cover => {
-                cover.style.transform = `translateX(${moveX}px) translateY(${moveY}px)`;
-                cover.querySelector('.glow-effect').style.transform = `translateX(${-moveX*1.5}px) translateY(${-moveY*1.5}px)`;
-            });
-        });
-    </script>
+    <section class="section" id="writing" aria-labelledby="writing-title">
+      <div class="section-heading"><div><p class="eyebrow">03 / Writing &amp; reflection</p><h2 id="writing-title">Learning alongside AI.</h2></div><p>I write in English and Chinese about teaching, understanding, and finding oneself in a world increasingly shaped by AI.</p></div>
+      <div class="essays">
+        <article class="essay-feature"><p class="label">On understanding · July 2026</p><h3><a href="https://cinderzhang.substack.com/p/finding-oneself-in-the-ai-era">Finding Oneself<br>in the AI Era <span aria-hidden="true">↗</span></a></h3><p>What remains with us after the work is done? On capability, inward reflection, and the limits of what technology can give us.</p><span lang="zh" class="chinese">与 AI 同修</span></article>
+        <div class="essay-list"><article><p class="label">On teaching · May 2026</p><h3><a href="https://cinderzhang.substack.com/p/the-middle-is-for-the-machine-the">The Middle Is for the Machine. The Edges Are for You. <span aria-hidden="true">↗</span></a></h3><p>How the DRIVER workflow makes room for both AI-assisted work and the effort of understanding.</p></article><article><p class="label">Student work · April 2026</p><h3><a href="https://cinderzhang.substack.com/p/four-students-i-want-you-to-meet">Four Students I Want You to Meet <span aria-hidden="true">↗</span></a></h3><p>Students building financial applications and explaining the work in their own words. A few people I’m proud to introduce.</p></article><a class="text-link" href="https://cinderzhang.substack.com/">All essays on Substack · English &amp; 中文 <span aria-hidden="true">↗</span></a></div>
+      </div>
+    </section>
+
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading"><div><p class="eyebrow">04 / Projects &amp; tools</p><h2 id="projects-title">Ideas become working things.</h2></div><p>I build tools as part of learning and teaching. These public projects range from finance workflows to the everyday tools that make building easier.</p></div>
+      <div class="project-grid">
+        <article><p class="label">AI workflows</p><h3><a href="https://github.com/CinderZhang/driver-plugin">DRIVER Plugin <span aria-hidden="true">↗</span></a></h3><p>A practical implementation of the DRIVER methodology for finance and quantitative work.</p></article>
+        <article><p class="label">Financial analysis</p><h3><a href="https://github.com/CinderZhang/FAskills">Financial Analysis Skills <span aria-hidden="true">↗</span></a></h3><p>Financial analysis workflows packaged as a Claude Code plugin.</p></article>
+        <article><p class="label">Developer tools</p><h3><a href="https://github.com/CinderZhang/kiss-tmux">kiss-tmux <span aria-hidden="true">↗</span></a></h3><p>A browser-based terminal multiplexer in Go for Windows.</p></article>
+      </div>
+      <a class="text-link section-link" href="https://github.com/CinderZhang?tab=repositories">Explore my GitHub repositories <span aria-hidden="true">↗</span></a>
+    </section>
+
+    <section class="about section" id="about" aria-labelledby="about-title">
+      <div><p class="eyebrow">A little more about me</p><h2 id="about-title">Cinder Zhang<span class="wordmark-dot">.</span></h2><p class="name-note">Also published as Xinde Zhang</p></div>
+      <div><p class="about-position">AI Finance Faculty | AI-Integrated Curriculum Architect<br>Daniels School of Business, Purdue University</p><p>I bring a background in finance, mathematics, and computer science to my work. Before Purdue, I developed the Financial Data Analytics program at the University of Arkansas. I am also Co-Founder of Driver AI.</p><p>I care about the opportunities students gain through their work, and the judgment they carry into whatever comes next.</p><div class="about-links"><a href="https://www.business.purdue.edu/faculty/home.php?username=zhan6028">Purdue profile ↗</a><a href="https://www.linkedin.com/in/cinder-zhang">Connect on LinkedIn ↗</a><a href="https://github.com/CinderZhang">GitHub ↗</a></div></div>
+    </section>
+    <section class="resources" id="resources" aria-label="Data and learning resources"><p class="eyebrow">Useful starting points</p><div><a href="https://fred.stlouisfed.org/">FRED economic data ↗</a><a href="https://www.sec.gov/edgar/search/">SEC EDGAR filings ↗</a><a href="https://colab.google/">Google Colab ↗</a></div></section>
+  </main>
+  <footer><span>© Cinder Zhang</span><span>Finance, AI, and the work of understanding.</span><a href="#home">Back to top ↑</a></footer>
 </body>
 </html>
