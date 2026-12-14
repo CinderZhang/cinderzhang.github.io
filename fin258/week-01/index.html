@@ -1,0 +1,476 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Week 1: What an LLM Is</title><link rel="icon" href="data:,"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=IBM+Plex+Mono&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" media="print" onload="this.media='all'"><link rel="stylesheet" href="../site.css"></head>
+<body>
+<header class="bar"><div class="bar-in"><a class="brand" href="../index.html">AI in Finance<span>FIN 25800</span></a><nav><a href="lab-01-meet-the-llm.html">Lab 01</a><a href="../index.html#videos">Videos</a></nav></div></header>
+<div class="hero"><div class="hero-in"><p class="wk">Week 1</p><h1>What an LLM Is</h1><div class="inout"><div><h2>You arrive with</h2><p>a chat AI you have used for homework.</p>
+</div><div><h2>You leave with</h2><p>a plain-words answer to &quot;how did the AI produce that?&quot;, and one AI
+number you checked against its source. Week 2 sets the AI up for learning. Week 3 sets it up for work.</p>
+</div></div></div></div><aside class="popnote" data-test="../popup-test.html"><div class="popnote-in"><p><strong>Allow popups for this lesson.</strong> Each exercise, lab and reading opens in a popup window, so this page stays open.</p><button class="btn quiet" type="button" data-poptest>Test a popup</button></div></aside><div class="strip"><div class="strip-in"><span class="count" aria-live="polite"></span><span class="meter"><i></i></span><button class="btn" type="button">Start</button></div></div><div class="frame"><aside class="side"><p>On this page</p><a href="#path">Your path</a><a href="#about-the-steps-in-this-course">About the steps in this course</a><a href="#why-this-matters">Why this matters</a><a href="#your-week">Your week</a><a href="#read">Read</a><a href="#study-the-readings-with-an-ai-tutor">Study the readings with an AI tutor</a><a href="#1-an-llm-predicts-the-next-word">1. An LLM predicts the next word</a><a href="#2-how-it-learned">2. How it learned</a><a href="#3-tokens">3. Tokens</a><a href="#4-why-it-makes-things-up">4. Why it makes things up</a><a href="#5-what-this-means-for-you">5. What this means for you</a><a href="#words-for-this-week">Words for this week</a><a href="#before-week-2--do-these">Before Week 2 — do these</a></aside><main class="main"><section id="path"><h2>Your path</h2><div class="path-intro"><p>The videos are by Dr. Zhang. Their narration is on the course website as text too. The
+exercises on this page are ungraded. Write your answer down first. Then open the answer.</p>
+</div><ol class="rail" data-week="w01"><li class="stn locked" data-id="part-1" data-kind="video" data-name="Part 1"><span class="node"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg></span><div class="card"><button class="head" type="button" aria-expanded="false"><span class="t">Part 1</span><span class="d">What I hope you can do six months after FIN 25800, and the analyst&#x27;s story</span><span class="s"></span></button><div class="body"><div class="acts"><button class="btn" type="button" data-play data-title="Week 1, part 1: what I hope you can do six months after FIN 25800, and the analyst&#x27;s story" data-yt="vH-kIV5or0c"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg> Play part 1</button><span class="also"><a href="video-narration.html#part-1">Read part 1 as text</a> (a popup window)</span><button class="btn quiet" type="button" data-mark>I read it</button></div></div></div></li><li class="stn locked" data-id="quiz-1-1" data-kind="quiz" data-name="Exercise 1-1"><span class="node"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.2 5.6a2.9 2.9 0 1 1 4.3 2.5c-.9.5-1.4 1-1.4 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="8" cy="13" r="1.1" fill="currentColor"/></svg></span><div class="card"><button class="head" type="button" aria-expanded="false"><span class="t">Exercise 1-1</span><span class="d">Ungraded exercise. Write your answer, then see ours.</span><span class="s"></span></button><div class="body"><div class="q"><p>Did the AI lie to that analyst? How do you think it got that number? Answer
+in one sentence.</p>
+</div><div class="acts"><a class="btn" href="quiz-1-1.html">Open Exercise 1-1</a><span class="also">Opens in a popup window.</span></div></div></div></li><li class="stn locked" data-id="part-2" data-kind="video" data-name="Part 2"><span class="node"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg></span><div class="card"><button class="head" type="button" aria-expanded="false"><span class="t">Part 2</span><span class="d">The next word; deterministic and probabilistic</span><span class="s"></span></button><div class="body"><div class="acts"><button class="btn" type="button" data-play data-title="Week 1, part 2: the next word; deterministic and probabilistic" data-yt="oKKgsLZTo7Q"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg> Play part 2</button><span class="also"><a href="video-narration.html#part-2">Read part 2 as text</a> (a popup window)</span><button class="btn quiet" type="button" data-mark>I read it</button></div></div></div></li><li class="stn locked" data-id="quiz-1-2" data-kind="quiz" data-name="Exercise 1-2"><span class="node"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.2 5.6a2.9 2.9 0 1 1 4.3 2.5c-.9.5-1.4 1-1.4 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="8" cy="13" r="1.1" fill="currentColor"/></svg></span><div class="card"><button class="head" type="button" aria-expanded="false"><span class="t">Exercise 1-2</span><span class="d">Ungraded exercise. Write your answer, then see ours.</span><span class="s"></span></button><div class="body"><div class="q"><p>You ask a chat AI the same question in two new chats, and you run Excel's
+=SUM on the same cells twice. Which one is deterministic? Which one is probabilistic?</p>
+</div><div class="acts"><a class="btn" href="quiz-1-2.html">Open Exercise 1-2</a><span class="also">Opens in a popup window.</span></div></div></div></li><li class="stn locked" data-id="part-3" data-kind="video" data-name="Part 3"><span class="node"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg></span><div class="card"><button class="head" type="button" aria-expanded="false"><span class="t">Part 3</span><span class="d">The loop; what the model reads</span><span class="s"></span></button><div class="body"><div class="acts"><button class="btn" type="button" data-play data-title="Week 1, part 3: the loop; what the model reads" data-yt="Zea7iV3mMhc"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg> Play part 3</button><span class="also"><a href="video-narration.html#part-3">Read part 3 as text</a> (a popup window)</span><button class="btn quiet" type="button" data-mark>I read it</button></div></div></div></li><li class="stn locked" data-id="quiz-1-3" data-kind="quiz" data-name="Exercise 1-3"><span class="node"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.2 5.6a2.9 2.9 0 1 1 4.3 2.5c-.9.5-1.4 1-1.4 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="8" cy="13" r="1.1" fill="currentColor"/></svg></span><div class="card"><button class="head" type="button" aria-expanded="false"><span class="t">Exercise 1-3</span><span class="d">Ungraded exercise. Write your answer, then see ours.</span><span class="s"></span></button><div class="body"><div class="q"><p>Use the made-up probabilities of part 2. You run the prompt 200 times. About
+how many answers say 391? Which fiscal year is 391?</p>
+</div><div class="acts"><a class="btn" href="quiz-1-3.html">Open Exercise 1-3</a><span class="also">Opens in a popup window.</span></div></div></div></li><li class="stn locked" data-id="lab-1-1" data-kind="lab" data-name="Lab 1-1"><span class="node"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 1.5h4M6.6 1.5v4.2L2.8 12.6a1.3 1.3 0 0 0 1.1 1.9h8.2a1.3 1.3 0 0 0 1.1-1.9L9.4 5.7V1.5M4.6 10h6.8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div class="card"><button class="head" type="button" aria-expanded="false"><span class="t">Lab 1-1</span><span class="d">Set up, and next word</span><span class="s"></span></button><div class="body"><p>Do the task. This page stays open and keeps your place.</p><div class="acts"><a class="btn" href="lab-01-meet-the-llm.html#lab-1-1-set-up">Open Lab 1-1</a><button class="btn quiet" type="button" data-done>I finished Lab 1-1</button><span class="also">Opens in a popup window.</span></div></div></div></li><li class="stn locked" data-id="part-4" data-kind="video" data-name="Part 4"><span class="node"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg></span><div class="card"><button class="head" type="button" aria-expanded="false"><span class="t">Part 4</span><span class="d">Training, inference and tokens</span><span class="s"></span></button><div class="body"><div class="acts"><button class="btn" type="button" data-play data-title="Week 1, part 4: training, inference and tokens" data-yt="flWwKZ_QJqE"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg> Play part 4</button><span class="also"><a href="video-narration.html#part-4">Read part 4 as text</a> (a popup window)</span><button class="btn quiet" type="button" data-mark>I read it</button></div></div></div></li><li class="stn locked" data-id="quiz-1-4" data-kind="quiz" data-name="Exercise 1-4"><span class="node"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.2 5.6a2.9 2.9 0 1 1 4.3 2.5c-.9.5-1.4 1-1.4 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="8" cy="13" r="1.1" fill="currentColor"/></svg></span><div class="card"><button class="head" type="button" aria-expanded="false"><span class="t">Exercise 1-4</span><span class="d">Ungraded exercise. Write your answer, then see ours.</span><span class="s"></span></button><div class="body"><div class="q"><p>A 3,000-word reading is about how many tokens?</p>
+</div><div class="acts"><a class="btn" href="quiz-1-4.html">Open Exercise 1-4</a><span class="also">Opens in a popup window.</span></div></div></div></li><li class="stn locked" data-id="lab-1-2" data-kind="lab" data-name="Lab 1-2"><span class="node"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 1.5h4M6.6 1.5v4.2L2.8 12.6a1.3 1.3 0 0 0 1.1 1.9h8.2a1.3 1.3 0 0 0 1.1-1.9L9.4 5.7V1.5M4.6 10h6.8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div class="card"><button class="head" type="button" aria-expanded="false"><span class="t">Lab 1-2</span><span class="d">Explain it back</span><span class="s"></span></button><div class="body"><p>Do the task. This page stays open and keeps your place.</p><div class="acts"><a class="btn" href="lab-01-meet-the-llm.html#lab-1-2-explain-it-back">Open Lab 1-2</a><button class="btn quiet" type="button" data-done>I finished Lab 1-2</button><span class="also">Opens in a popup window.</span></div></div></div></li><li class="stn locked" data-id="part-5" data-kind="video" data-name="Part 5"><span class="node"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg></span><div class="card"><button class="head" type="button" aria-expanded="false"><span class="t">Part 5</span><span class="d">The training cutoff, hallucination and web search</span><span class="s"></span></button><div class="body"><div class="acts"><button class="btn" type="button" data-play data-title="Week 1, part 5: the training cutoff, hallucination and web search" data-yt="dKBq7TErRfM"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg> Play part 5</button><span class="also"><a href="video-narration.html#part-5">Read part 5 as text</a> (a popup window)</span><button class="btn quiet" type="button" data-mark>I read it</button></div></div></div></li><li class="stn locked" data-id="quiz-1-5" data-kind="quiz" data-name="Exercise 1-5"><span class="node"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.2 5.6a2.9 2.9 0 1 1 4.3 2.5c-.9.5-1.4 1-1.4 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="8" cy="13" r="1.1" fill="currentColor"/></svg></span><div class="card"><button class="head" type="button" aria-expanded="false"><span class="t">Exercise 1-5</span><span class="d">Ungraded exercise. Write your answer, then see ours.</span><span class="s"></span></button><div class="body"><div class="q"><p>You ask an AI for Coca-Cola's 2024 dividends per share. The answer has no
+source links. Did it predict that number or look it up? What do you do next?</p>
+</div><div class="acts"><a class="btn" href="quiz-1-5.html">Open Exercise 1-5</a><span class="also">Opens in a popup window.</span></div></div></div></li><li class="stn locked" data-id="part-6" data-kind="video" data-name="Part 6"><span class="node"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg></span><div class="card"><button class="head" type="button" aria-expanded="false"><span class="t">Part 6</span><span class="d">The check</span><span class="s"></span></button><div class="body"><div class="acts"><button class="btn" type="button" data-play data-title="Week 1, part 6: the check" data-yt="mfdeR4ZGDcI"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg> Play part 6</button><span class="also"><a href="video-narration.html#part-6">Read part 6 as text</a> (a popup window)</span><button class="btn quiet" type="button" data-mark>I read it</button></div></div></div></li><li class="stn locked" data-id="quiz-1-6" data-kind="quiz" data-name="Exercise 1-6"><span class="node"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.2 5.6a2.9 2.9 0 1 1 4.3 2.5c-.9.5-1.4 1-1.4 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="8" cy="13" r="1.1" fill="currentColor"/></svg></span><div class="card"><button class="head" type="button" aria-expanded="false"><span class="t">Exercise 1-6</span><span class="d">Ungraded exercise. Write your answer, then see ours.</span><span class="s"></span></button><div class="body"><div class="q"><p>Explain it to a friend in three sentences: how the AI produced its answer,
+why it can be wrong, and what you check. Use the words prompt, inference and
+probabilistic. Say it out loud, with no notes.</p>
+</div><div class="acts"><a class="btn" href="quiz-1-6.html">Open Exercise 1-6</a><span class="also">Opens in a popup window.</span></div></div></div></li><li class="stn locked" data-id="lab-1-3" data-kind="lab" data-name="Lab 1-3"><span class="node"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 1.5h4M6.6 1.5v4.2L2.8 12.6a1.3 1.3 0 0 0 1.1 1.9h8.2a1.3 1.3 0 0 0 1.1-1.9L9.4 5.7V1.5M4.6 10h6.8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div class="card"><button class="head" type="button" aria-expanded="false"><span class="t">Lab 1-3</span><span class="d">The dividend
+check</span><span class="s"></span></button><div class="body"><p>Do the task. This page stays open and keeps your place.</p><div class="acts"><a class="btn" href="lab-01-meet-the-llm.html#lab-1-3-the-dividend-check">Open Lab 1-3</a><button class="btn quiet" type="button" data-done>I finished Lab 1-3</button><span class="also">Opens in a popup window.</span></div></div></div></li><li class="stn locked" data-id="part-7" data-kind="video" data-name="Part 7"><span class="node"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg></span><div class="card"><button class="head" type="button" aria-expanded="false"><span class="t">Part 7</span><span class="d">What to do before Week 2</span><span class="s"></span></button><div class="body"><div class="acts"><button class="btn" type="button" data-play data-title="Week 1, part 7: what to do before Week 2" data-yt="BH4Uc5tpedU"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg> Play part 7</button><span class="also"><a href="video-narration.html#part-7">Read part 7 as text</a> (a popup window)</span><button class="btn quiet" type="button" data-mark>I read it</button></div></div></div></li></ol><div class="finish"><h3>The path is done</h3><p>Then go on with step 2 of &quot;Your week&quot;: the reading list.</p><a class="btn go" href="#read">Go to the reading list</a></div><p class="reset"><button type="button">Start this path over</button> (clears your place and your answers in this browser).</p></section>
+<section id="about-the-steps-in-this-course"><h2>About the steps in this course</h2><div class="prose"><p><strong>Ask the AI. Try its directions. Verify the result yourself.</strong> Menus and replies change.
+If a video shows a menu, treat it as an example from the day it was recorded.</p>
+<ol>
+<li><strong>Ask.</strong> Name the task, device, app and type of account. Ask the app itself if it has
+a chat. For other tools, use your course AI. For example, “I’m using a browser on a
+laptop. How do I find a past conversation? How will I know I found the right one?”</li>
+<li><strong>Try.</strong> Take one step yourself. If the option is missing, describe the labels you
+actually see and ask for another route. Leave private details out.</li>
+<li><strong>Verify.</strong> Open the conversation and compare its first message with your own.
+For a calculation, use a hand answer or the original source. A second AI saying
+“yes” does not establish that the first answer is right.</li>
+</ol>
+<p>If you're still stuck, check the provider's help for your account or describe what you
+could and couldn't confirm. Read permissions before granting access. Keep private data
+out of screenshots. Use AI only where the task allows it. Exam rules come from the
+course and the LMS.</p>
+</div></section>
+<section id="why-this-matters"><h2>Why this matters</h2><div class="prose"><p><strong>Six months after FIN 25800, you encounter a financial problem nobody has taught you to
+solve. What will you do?</strong></p>
+<p>If you can formulate the problem, use AI to learn what you need to know, check the result
+independently, and explain it in your own words, I'll consider this course a success.</p>
+<p>An analyst at a bank asks an AI for a company's revenue. The answer comes back in one
+second, in a clean sentence, with a number. The number is last year's. The analyst puts it
+in a client note. The client finds the error before the analyst does.</p>
+<p>The AI did not lie. It did what it was built to do: it wrote likely next words.
+A professional knows that difference, and checks the number before it leaves the desk.
+This course trains you to be that professional.</p>
+</div></section>
+<section id="your-week"><h2>Your week</h2><div class="prose"><p><a href="../resources/grading.html">What earns credit</a> · <a href="../resources/privacy.html">Sharing work safely</a>.
+Prefer cropped screenshots in the LMS. Follow the private route wherever a video
+mentions a public link and your work needs to stay private.</p>
+<p>The week is a path. Do the steps in order. The video comes in seven parts. Each part ends
+by sending you here, to an ungraded exercise or a lab task. Do it before you start the next part.</p>
+<ol>
+<li>Follow the path below: the seven video parts, Exercise 1-1 to Exercise 1-6, and Lab 1-1 to Lab 1-3.</li>
+<li>Read the reading list.</li>
+<li>Study readings 1 to 3 with an AI tutor: three chats (the steps below).</li>
+<li>Submit the <a href="lab-01-meet-the-llm.html">Lab 01</a> checkout quiz in the LMS.</li>
+<li>Take the Week 1 quiz in the LMS: 25 questions.</li>
+<li>Practice.</li>
+</ol>
+<p>Practice: close the AI and your notes. Explain each word in &quot;Words for this week&quot; out
+loud. Then work the token example for a 3,000-word reading.</p>
+</div></section>
+<section id="read"><h2>Read</h2><div class="prose"><p class="popline">Each reading opens in a popup window.</p><p>The Week 1 quiz is drawn from these readings, this page and the video. Read all of them.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>Reading</th>
+<th>What to read</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>3Blue1Brown, &quot;Large Language Models explained briefly&quot;. Start here: <a href="https://www.3blue1brown.com/lessons/mini-llm" target="_blank" rel="noopener">https://www.3blue1brown.com/lessons/mini-llm</a></td>
+<td>The whole text page, then the video on it</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Google Machine Learning Crash Course, &quot;Introduction to Large Language Models&quot;. Start here: <a href="https://developers.google.com/machine-learning/crash-course/llm" target="_blank" rel="noopener">https://developers.google.com/machine-learning/crash-course/llm</a></td>
+<td>This one page, including &quot;Click the icon to learn more about tokens&quot; and the exercise at the end. Stop there: do not go on to &quot;What's a Large Language Model?&quot;</td>
+</tr>
+<tr>
+<td>3</td>
+<td>OpenAI Help, &quot;Understanding and counting tokens&quot;. Start here: <a href="https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them" target="_blank" rel="noopener">https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them</a></td>
+<td>The whole article. Skim &quot;Count a complete Responses input&quot; and &quot;Account for multiple completions&quot;; they are for programmers</td>
+</tr>
+<tr>
+<td>4</td>
+<td>This page, sections 1 to 5 and &quot;Words for this week&quot;</td>
+<td>All of it</td>
+</tr>
+</tbody>
+</table></div>
+<p>What to look for:</p>
+<ul>
+<li><strong>3Blue1Brown:</strong> what an LLM is; how a chatbot is built from one; why the answer changes
+from run to run; parameters; how training works (pre-training, then RLHF); GPUs; the
+transformer and attention; why nobody can fully explain a single prediction.</li>
+<li><strong>Google:</strong> what a language model estimates; tokens and subwords; the probability table;
+N-grams; context; why longer N-grams stop helping; recurrent neural networks versus
+LLMs.</li>
+<li><strong>OpenAI:</strong> what a token can be; why token count is not word count; the rough estimates;
+spaces and capitals; input, output and reasoning tokens; the context window; what to do
+when the input is too large; why a lower price per token is not always a lower cost.</li>
+</ul>
+</div></section>
+<section id="study-the-readings-with-an-ai-tutor"><h2>Study the readings with an AI tutor</h2><div class="prose"><p>Do this for readings 1 to 3. Reading 4 is this page and has no tutor chat. Read each
+reading first. Then let an AI tutor ask you questions about it. The tutor does not explain
+the reading to you. You answer from what you read.</p>
+<ol>
+<li>
+<p>Open <a href="https://gemini.google.com/" target="_blank" rel="noopener">Gemini</a>, <a href="https://chatgpt.com/" target="_blank" rel="noopener">ChatGPT</a>, or another
+chat AI you already use.</p>
+</li>
+<li>
+<p>Ask the app how to have it tutor you one question at a time. Try its suggestion
+or use a regular chat. The test is whether it waits for you to answer.</p>
+</li>
+<li>
+<p>Send this request. Put the reading's title and link in the brackets:</p>
+<blockquote>
+<p>I just read &quot;[title]&quot; ([link]). Be my tutor. Do not explain the reading to me. Ask me
+one question at a time to find out what I understood. If my answer is wrong, give me a
+hint, not the answer. After 8 questions, list what I got right and what I should
+reread.</p>
+</blockquote>
+</li>
+<li>
+<p>Answer each question yourself. Do not open the reading while you answer.</p>
+</li>
+<li>
+<p>Read the tutor's list. Check each point against the reading. The tutor can be wrong too.</p>
+</li>
+<li>
+<p>Reread what the list told you to reread.</p>
+</li>
+<li>
+<p>Save a screenshot or a share link. You submit it in the Lab 01 checkout.</p>
+</li>
+</ol>
+<p>Use one chat for each of readings 1 to 3: three chats.</p>
+</div></section>
+<section id="1-an-llm-predicts-the-next-word"><h2>1. An LLM predicts the next word</h2><div class="prose"><p>An LLM (large language model) is a program that reads text and predicts the next word. The
+text you send to the AI is the <strong>prompt</strong>. The model gives every possible next word a probability. Then it picks one, adds it, and predicts again.
+A chat AI is an LLM that repeats this until the answer is done. Strictly, it predicts the next
+token, a word or a piece of a word; section 3 explains tokens.</p>
+<p><strong>Worked example.</strong> You type: &quot;Apple's revenue in fiscal 2025 was $&quot;. The probabilities below
+are made up to show the idea; the dollar amounts are real.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Next word</th>
+<th>Probability (made up)</th>
+<th>What the number really is</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>416</td>
+<td>0.46</td>
+<td>fiscal 2025: $416.2 billion — correct</td>
+</tr>
+<tr>
+<td>391</td>
+<td>0.30</td>
+<td>fiscal 2024: $391.0 billion</td>
+</tr>
+<tr>
+<td>383</td>
+<td>0.12</td>
+<td>fiscal 2023: $383.3 billion</td>
+</tr>
+<tr>
+<td>any other word</td>
+<td>0.12</td>
+<td>—</td>
+</tr>
+</tbody>
+</table></div>
+<p>Source of the real numbers: Apple's 10-K reports in SEC EDGAR (fiscal 2023: $383,285
+million; fiscal 2024: $391,035 million; fiscal 2025: $416,161 million). A <strong>fiscal year</strong> is
+the 12 months a company uses for its accounts; Apple's ends in September. A <strong>10-K</strong> is the
+annual report a U.S. public company files with the SEC. <strong>SEC EDGAR</strong> is the SEC's free
+website of company filings.</p>
+<p>Chat apps usually pick by chance, weighted by the probabilities, so the top word does not
+always win. The model picks &quot;416&quot; more often than any other word: 46 times in 100. About 30
+times in 100, in this made-up case, it picks &quot;391&quot;. Both answers read the same. Both sound
+sure. Only one is right. This is why the same question can get a different answer.</p>
+<p>The same arithmetic works for any number of runs. In 200 runs, about 0.30 × 200 = 60
+answers say &quot;391&quot;. The answers that are not &quot;416&quot; are 1 − 0.46 = 0.54 of the runs: about
+0.54 × 200 = 108 of them.</p>
+<p><strong>The same number, written three ways.</strong> $416 billion, $416.2 billion and $416,161 million
+are one number: Apple's fiscal 2025 revenue, rounded differently. Count them as the same
+answer. $391 billion is a different number: it is fiscal 2024's.</p>
+<p><strong>What the AI says about its own probabilities.</strong> Ask a chat AI how likely its words were
+and it will write numbers, for example &quot;416: 90%, 391: 7%&quot; (made up here). Those numbers
+are its own guesses, written like any other text. It cannot read its real probabilities.</p>
+<p><strong>Deterministic or probabilistic.</strong> Deterministic: the same input always gives the same
+output. An Excel formula is deterministic: <code>=416161/1000</code> gives 416.161 every time.
+Probabilistic: the same input can give different outputs. A chat AI is probabilistic: the
+same prompt can come back 416 one time and 391 the next. Section 2 sharpens this. A financial model in a spreadsheet
+should be deterministic: the same inputs give the same answer, so someone else can check
+your work. The AI that helps you build it is not.</p>
+<p><strong>What the model reads.</strong> The model reads more than your newest message. It reads your
+prompt, the chat so far, and instructions the app adds that you never see. It predicts the
+next word of all that text. Change the instructions and the same model acts differently:
+ChatGPT's Study mode is an example: OpenAI says Study mode runs on custom system
+instructions. Week 2 teaches how to write a good prompt.</p>
+</div></section>
+<section id="2-how-it-learned"><h2>2. How it learned</h2><div class="prose"><p>The model learned from a very large amount of text. In training, it saw a piece of text with
+the last word hidden. It gave every possible word a probability, saw the real word, and
+adjusted itself to give the real word a higher probability next time. It did
+this for many, many trillions of examples (3Blue1Brown). What it adjusted are numbers inside the model, called parameters.
+Then people tuned it to answer like a helpful assistant. The 3Blue1Brown page shows both
+steps. Tuning shapes how it sounds: helpful and sure. It does not check its facts.</p>
+<p><strong>Training, then inference.</strong> Training is when the model learns: the company does it before
+the model is released, and the parameters change. Inference is when the model is used: every
+time you send a prompt. The parameters stay fixed, so your chat does not retrain the model on
+the spot. At inference, the model uses what it learned in training and the text it reads now.
+Whether a company uses your chats to train its next model is a Week 2 question: privacy
+settings.</p>
+<p><strong>Deterministic, on one condition.</strong> 3Blue1Brown says the model itself is deterministic.
+That is true if the parameters are fixed, as they are during inference, and the input is
+exactly the same: then the same text gives the same probabilities, and the chance comes in
+only when the app picks a word.</p>
+<p>Real servers add a twist. In 2025 Thinking Machines Lab sent &quot;Tell me about Richard
+Feynman&quot; to one model 1,000 times with the random pick turned off, so it should take the
+top word every time. They got 80 different answers. All 1,000 matched for the first 102
+tokens; then 992 said Feynman was born in &quot;Queens, New York&quot; and 8 said &quot;New York City&quot;.
+The cause: a server handles many people's requests together, and the size of that batch
+changes the computer's arithmetic very slightly. With their fix, all 1,000 answers were
+identical, but the model ran slower (Thinking Machines Lab, &quot;Defeating Nondeterminism in
+LLM Inference&quot;, 2025: <a href="https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/" target="_blank" rel="noopener">https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/</a>).
+An AI chat cannot promise you the same answer twice. Your spreadsheet can.</p>
+<p><strong>A database looks up; an LLM predicts.</strong> SEC EDGAR is a database of company filings. Open
+Apple's 10-K there and the revenue number is the same every time, and you know where it
+came from. An LLM with
+no web search predicts likely words. Its answer can change from run to run, and it shows no
+source. What it learned is blended into its parameters. That is why it can mix up nearby
+years, like 416 and 391.</p>
+</div></section>
+<section id="3-tokens"><h2>3. Tokens</h2><div class="prose"><p>An LLM does not read whole words. It reads tokens: words or pieces of words. In English, 1 token is
+about 4 characters, and 100 tokens are about 75 words (OpenAI Help). This is a rough
+estimate for ordinary English; numbers and tables count differently.</p>
+<p><strong>Worked example.</strong> A 1,500-word reading is about 1,500 ÷ 75 × 100 = 2,000 tokens.</p>
+<p>Why it matters: AI tools count, limit and charge by tokens. The most tokens a model can read
+at once is its <strong>context window</strong>. Your prompt, the chat so far and the app's instructions
+must all fit in it. A very long chat or reading can push the oldest text out.</p>
+<p><strong>Worked example.</strong> These numbers are made up. A context window holds 8,000 tokens. The
+app's instructions and the chat so far take 1,500 tokens. You paste a 2,400-word reading:
+2,400 ÷ 75 × 100 = 3,200 tokens. 1,500 + 3,200 = 4,700 tokens, so it fits. Paste a
+6,000-word reading and it is 1,500 + 8,000 = 9,500 tokens. That is more than 8,000, so it
+does not all fit.</p>
+</div></section>
+<section id="4-why-it-makes-things-up"><h2>4. Why it makes things up</h2><div class="prose"><p>The model learned from text up to a date: its <strong>training cutoff</strong>. It did not see anything
+after that date. If you ask about something after that date, it still predicts likely
+words. It does not stop and say &quot;I don't know&quot; unless it was tuned to.</p>
+<p><strong>Worked example.</strong> Apple's fiscal 2026 ended on September 26, 2026. Its revenue was $478.8
+billion ($478,834 million; Apple 10-K, SEC EDGAR). Ask a model whose training stopped
+before that report, with no web search and without pasting the report in, for &quot;Apple's fiscal 2026 revenue&quot;. It cannot have
+seen the number. If its training data included the fiscal 2025 report, it may write $416
+billion, which is fiscal 2025, in a sure sentence. When an AI states something false as if
+it were a fact, that is called a <strong>hallucination</strong>.</p>
+<p>A cutoff is not the only cause. Even for facts from before its cutoff, the model still predicts; it does not look
+up. That is why, in section 1, it sometimes picks &quot;391&quot;.</p>
+<p><strong>When the AI searches the web.</strong> Some chat AIs, Gemini among them, can search the web
+before they answer. When one searches, it reads pages and may show source links under its
+answer. A source link is something you can check. Open it and see that the page gives the
+same number for the same year. Search lowers the chance of an error; it
+does not remove it. The AI can read the wrong page or the wrong year. With no source shown,
+you cannot tell where the number came from.</p>
+<p><strong>Worked example.</strong> You ask an AI for Coca-Cola's 2024 dividends per share. A <strong>dividend
+per share</strong> is the cash a company pays for each share of its stock. The answer comes back
+with no source links. You cannot tell whether the AI predicted the number or looked it up.
+So you find the source yourself, such as the company's investor page or its 10-K, and you
+check the year.</p>
+<p><strong>Worked example: the whole check.</strong> You ask an AI: &quot;Which Microsoft dividends per share had
+an ex-dividend date in calendar year 2025? Give the total.&quot; Suppose it answers $3.32 and
+shows no source link.</p>
+<p>Two words first. The <strong>ex-dividend date</strong> is the first day a new buyer of the stock does
+not get that dividend. It is a different date from the day the company announces the
+dividend and the day it pays it. A <strong>calendar year</strong> is January 1 to December 31.</p>
+<ol>
+<li>
+<p>Ask your AI how to find Microsoft's dividend history spreadsheet. Start at
+<a href="https://www.microsoft.com/en-us/investor/dividends-and-stock-history" target="_blank" rel="noopener">Microsoft Investor Relations</a>.
+Download the workbook and check that it gives individual dates and amounts.</p>
+<p><strong>Look at the labels under the bars.</strong> Could you use this chart alone to
+decide which payments count for calendar 2025?</p>
+<p><img src="img/help-microsoft-dividend-history.png" alt="Microsoft quarterly dividend chart with FiscalYear and FiscalQuarter filters. The bars display dividend amounts and fiscal periods, without ex-dividend dates." /></p>
+<p><em>Microsoft Investor Relations, Dividends and Stock History, November 27, 2026.</em>
+The chart groups dividends by fiscal quarter. Compare the labels with the
+ex-dividend dates in the workbook below.</p>
+</li>
+<li>
+<p>Open the file. Use the sheet <strong>Quarterly Dividend</strong>.</p>
+</li>
+<li>
+<p>Read down the <strong>Ex-Dividend Date</strong> column. Keep the rows with a 2025 date.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Dividend Period</th>
+<th>Amount</th>
+<th>Announcement Date</th>
+<th>Ex-Dividend Date</th>
+<th>Count it?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>FY2025 Q1</td>
+<td>$0.83</td>
+<td>Sep 16, 2024</td>
+<td>Nov 21, 2024</td>
+<td>No: the ex-dividend date is in 2024</td>
+</tr>
+<tr>
+<td>FY2025 Q2</td>
+<td>$0.83</td>
+<td>Dec 3, 2024</td>
+<td>Feb 20, 2025</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>FY2025 Q3</td>
+<td>$0.83</td>
+<td>Mar 11, 2025</td>
+<td>May 15, 2025</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>FY2025 Q4</td>
+<td>$0.83</td>
+<td>Jun 10, 2025</td>
+<td>Aug 21, 2025</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>FY2026 Q1</td>
+<td>$0.91</td>
+<td>Sep 15, 2025</td>
+<td>Nov 20, 2025</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>FY2026 Q2</td>
+<td>$0.91</td>
+<td>Dec 2, 2025</td>
+<td>Feb 19, 2026</td>
+<td>No: announced in 2025, ex-dividend date in 2026</td>
+</tr>
+</tbody>
+</table></div>
+</li>
+<li>
+<p>Add the amounts you kept: $0.83 + $0.83 + $0.83 + $0.91 = $3.40.</p>
+</li>
+<li>
+<p>Compare. The AI said $3.32. That is 4 × $0.83, the four rows labeled FY2025: Microsoft's
+fiscal year 2025. You asked for calendar year 2025. The AI's total is wrong for your
+question.</p>
+</li>
+</ol>
+<p>Source: Microsoft's dividends file, read 2026-11-27. Lab 01 has you do this check for
+another year.</p>
+</div></section>
+<section id="5-what-this-means-for-you"><h2>5. What this means for you</h2><div class="prose"><p>A fluent answer is not a checked answer. Week 3 teaches the full check: trace the number to
+its source and its date.</p>
+</div></section>
+<section id="words-for-this-week"><h2>Words for this week</h2><div class="prose"><div class="scroll"><table>
+<thead>
+<tr>
+<th>Word</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>LLM</td>
+<td>Large language model: a program that predicts the next word of text</td>
+</tr>
+<tr>
+<td>Prompt</td>
+<td>The text you send to the AI</td>
+</tr>
+<tr>
+<td>Token</td>
+<td>A word or a piece of a word; about 4 characters in English</td>
+</tr>
+<tr>
+<td>Deterministic</td>
+<td>The same input always gives the same output (an Excel formula)</td>
+</tr>
+<tr>
+<td>Probabilistic</td>
+<td>The same input can give different outputs (a chat AI)</td>
+</tr>
+<tr>
+<td>Parameters</td>
+<td>The numbers inside the model that training adjusts</td>
+</tr>
+<tr>
+<td>Training</td>
+<td>When the model learns; its parameters change</td>
+</tr>
+<tr>
+<td>Inference</td>
+<td>When the model is used to answer a prompt; its parameters stay fixed</td>
+</tr>
+<tr>
+<td>Training data</td>
+<td>The text the model learned from</td>
+</tr>
+<tr>
+<td>Training cutoff</td>
+<td>The last date of the training data</td>
+</tr>
+<tr>
+<td>Context window</td>
+<td>The most tokens a model can read at once</td>
+</tr>
+<tr>
+<td>Hallucination</td>
+<td>Something false that the AI states as if it were a fact</td>
+</tr>
+<tr>
+<td>Fiscal year</td>
+<td>The 12 months a company uses for its accounts; Apple's ends in September</td>
+</tr>
+<tr>
+<td>10-K</td>
+<td>The annual report a U.S. public company files with the SEC</td>
+</tr>
+<tr>
+<td>SEC EDGAR</td>
+<td>The SEC's free website of company filings</td>
+</tr>
+<tr>
+<td>Dividend per share</td>
+<td>The cash a company pays for each share of its stock</td>
+</tr>
+<tr>
+<td>Ex-dividend date</td>
+<td>The first day a new buyer of the stock does not get that dividend</td>
+</tr>
+<tr>
+<td>Calendar year</td>
+<td>January 1 to December 31</td>
+</tr>
+</tbody>
+</table></div>
+</div></section>
+<section id="before-week-2--do-these"><h2>Before Week 2 — do these</h2><div class="prose"><ol>
+<li>Study readings 1 to 3 with an AI tutor. Keep a screenshot or share link for each of the
+three chats.</li>
+<li>Finish <a href="lab-01-meet-the-llm.html">Lab 01</a> and submit its checkout quiz in the LMS.</li>
+<li>Keep your chat from Lab 01. Week 2 reopens it in the same app.</li>
+<li>Get your second AI: ChatGPT or Claude, at Pro or Plus level. It is required, and Lab 02
+uses it. You also need a Google account for Gemini. If you did not use Gemini this
+week, sign in to it once before Week 2.</li>
+<li>Read the rules for the three exams in your syllabus. The AI stays off. You use
+a locked browser with your face, hands and desk in view.</li>
+</ol>
+<p><strong>Lab 02 preview.</strong> Set up your AI for learning. Review its settings, know what never goes
+into a prompt, and give it context. The walkthrough uses Gemini.</p>
+</div></section></main></div>
+<dialog class="player" aria-label="Video"><div class="p-top"><h2></h2><button class="p-x" type="button" aria-label="Close the video">&times;</button></div><div class="p-v"></div><div class="p-bot"><p></p><button class="btn" type="button">Close</button></div></dialog>
+<script src="../site.js"></script>
+</body></html>

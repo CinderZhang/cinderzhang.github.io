@@ -5,3 +5,8 @@
 @media(max-width:700px){main,.site-header,footer{width:calc(100% - 36px)}.site-header{display:block;padding:20px 0}nav{gap:20px;margin-top:16px;font-size:13px}.hero{grid-template-columns:1fr;padding:44px 0;gap:36px}h1{font-size:45px}.hero .eyebrow{margin-bottom:18px}.intro{font-size:18px;margin-top:22px}.directory{padding:24px}.directory>a{padding:13px 0}.directory-foot{margin-top:19px}.section{padding:40px 0}.section-heading,.teaching-layout,.essays,.about{grid-template-columns:1fr;gap:25px}.section-heading{margin-bottom:28px}h2{font-size:33px}.section-heading>p{max-width:none}.teaching-layout{gap:34px}.teaching-philosophy{padding:24px}.teaching-philosophy>p:nth-child(2){font-size:20px}.paper{grid-template-columns:43px 1fr;gap:14px}.paper h3{font-size:21px}.essay-feature h3{font-size:34px}.project-grid{grid-template-columns:1fr;gap:26px}.about{gap:22px}.resources{display:block}.resources>div{gap:14px 23px;margin-top:14px}footer{flex-wrap:wrap}footer>span:nth-child(2){display:none}.research-top .text-link{font-size:12px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{body{background:white}.site-header nav,.directory,.button,.resources,footer{display:none}.hero,.section-heading,.teaching-layout,.essays,.about{display:block}.hero,.section{padding:20px 0}main,.site-header{width:100%}a{color:inherit}.paper,.book,.project-grid article{break-inside:avoid}}
+
+.directory .course-spot{background:var(--green);color:var(--paper);padding:16px 14px;margin:16px 0 0;border:0}
+.directory .course-spot:hover{background:#365447}
+.course-spot small{color:#f2e9d7}
+.course-spot>span:first-child{font-size:13px;color:#eac888;text-align:center}

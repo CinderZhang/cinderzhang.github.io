@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Week 1: What an LLM Is, as text</title><link rel="icon" href="data:,"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=IBM+Plex+Mono&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" media="print" onload="this.media='all'"><link rel="stylesheet" href="../site.css"></head>
+<body>
+<header class="bar"><div class="bar-in"><a class="brand" href="../index.html">AI in Finance<span>FIN 25800</span></a><nav><a href="index.html">Week 1</a><a href="index.html#path">Your path</a></nav></div></header>
+<main class="doc"><p class="crumb"><a href="index.html">Week 1: What an LLM Is</a></p><h1>The Week 1 video, as text</h1><div class="prose"><h2 id="part-1">Part 1</h2>
+<h3 id="1">1</h3>
+<p>Welcome to FIN 258, AI in Finance. Six months after FIN 258, you encounter a financial problem nobody has taught you to solve. What will you do? If you can formulate the problem, use AI to learn what you need to know, check the result independently, and explain it in your own words, I'll consider this course a success.</p>
+<h3 id="2">2</h3>
+<p>All right, this is Week 1. What is an LLM?</p>
+<p>My guess is most of you have already used a chat AI for your homework. You type in a question, you get an answer. Now, if I ask you, how did it come up with that answer, what would you tell me?</p>
+<p>And here's the part that I think is particularly interesting for us in finance. I can read the whole answer, it makes perfect sense to me, and the number is wrong.</p>
+<p>Let me give you an example. By the way, there are seven parts this week. When I give you a question or a lab task, go to the course website and do it. Then come back and we'll go over it together.</p>
+<h3 id="3">3</h3>
+<p>Say you're an analyst at a bank. I'm your client. I want to know how much revenue a company had this past year.</p>
+<p>So you ask the AI. One second, you have the number. Actually, it even wrote the sentence for you. You read it, it looks fine, and you put it in the client note and send it to me.</p>
+<p>Now I call you back. I say, well, I have that number, too. I have it in the note you sent me last year.</p>
+<p>So the number was right for last year. Who found the mistake? Your client did.</p>
+<h3 id="4">4</h3>
+<p>Now suppose you tell me, well, the AI lied to me. Did it?</p>
+<p>And I'm curious, how do you think it got that particular number? Give me one sentence. That's Exercise 1-1 on the course website. I'll see you in Part 2.</p>
+<h2 id="part-2">Part 2</h2>
+<h3 id="5">5</h3>
+<p>No, I wouldn't say the AI lied to you. It actually did what it was designed to do. Let me show you what I mean.</p>
+<p>An LLM is a large language model. It's a program that reads some text and predicts what word comes next.</p>
+<p>The text I give it is my prompt. Now, for a second, let me have you do the work. Look at this line. Apple's revenue in fiscal 2025 was, and I'll put a dollar sign here.</p>
+<p>What would you put right after the dollar sign? Just give me the next word.</p>
+<h3 id="6">6</h3>
+<p>Okay, so what the model does is give every possible next word a probability. I made up the probabilities here. I have no idea what probability a particular model would give me.</p>
+<p>The revenue numbers, though, you can actually go back and find in Apple's 10-K reports on SEC EDGAR.</p>
+<p>Look at 416. I gave it a probability of 0.46. That's the one I want. Apple's fiscal 2025 revenue was 416.2 billion dollars.</p>
+<p>Now look at 391. I gave that one 0.30. Did I make up the 391? No. It's right there in the report. It's 391.0 billion dollars for fiscal 2024.</p>
+<p>And 383 gets 0.12. That's fiscal 2023, 383.3 billion dollars. Put all the other possibilities together and they get the remaining 0.12.</p>
+<h3 id="7">7</h3>
+<p>So which one is it going to pick? You probably say, well, 416. That's the highest one. I would agree with you if we always picked the highest one.</p>
+<p>But a chat app will typically pick by chance, weighted by those probabilities. So once it picks 416, it goes on and finishes the sentence. It could also pick 391 and finish the sentence just as nicely.</p>
+<p>Suppose I give it the same prompt 100 times. With my made-up probabilities, I'd expect about 46 answers with 416, and about 30 with 391.</p>
+<p>Read those two sentences to me and leave the number out. Can you hear any difference? They both sound just as sure. Only one of them is for the year I asked for.</p>
+<h3 id="8">8</h3>
+<p>Let me do something in Excel. Apple reports in millions. I want billions. So in a cell I type equals 416161 divided by 1000. I get 416.161.</p>
+<p>Now if I send you my spreadsheet, what do you get? Same number, right? That's what we mean by deterministic. Same input, same output, every time.</p>
+<p>Go back to the chat AI. I can give it the same prompt and get 416 this time and 391 the next time. That's probabilistic. The answer can vary. We'll come back to that after we talk about training.</p>
+<p>Now here's an interesting situation. I may very well ask the AI to help me build a financial model in Excel. I want that spreadsheet to be deterministic, so you can check my work. The AI that helped me build it is probabilistic.</p>
+<h3 id="9">9</h3>
+<p>Let me change the example a little bit. You open two new chats and ask the same question in both. Then you go to Excel and run equals SUM on the same cells twice.</p>
+<p>Which one is deterministic? Which one is probabilistic? That's Exercise 1-2 on the course website. Do that and come back for Part 3.</p>
+<h2 id="part-3">Part 3</h2>
+<h3 id="10">10</h3>
+<p>Excel's SUM is deterministic. The chat AI is probabilistic.</p>
+<p>Now, I said the model predicts one word. You probably say, well, I asked it one question and it gave me two pages. How did we get two pages out of one word?</p>
+<p>Let's go back to Apple. Say it picks 416. Now add 416 to the end of my prompt. Read the whole thing again. What would you put next? Probably billion, right?</p>
+<p>Add billion. Now what comes next? You just keep doing that until the answer is finished. That's the loop the chat AI runs.</p>
+<p>I've been saying word. To be precise, the model predicts the next token. It can be a whole word or a piece of a word. I'll show you in a minute why you might care.</p>
+<h3 id="11">11</h3>
+<p>Now when I say, read the whole thing again, how much of it are we talking about?</p>
+<p>Well, there's your prompt. There's also the chat so far. If I just say, what about last year, how do you even know I'm still talking about Apple? You'd have to go back and read what we were talking about, right?</p>
+<p>And there are instructions the app adds that you may never see. All of that goes together as the text the model uses to predict the next token.</p>
+<p>So I can change those instructions and get the same model to behave differently. Take ChatGPT's Study mode. OpenAI says it uses custom system instructions. Next week we'll work on the part you write, your prompt.</p>
+<h3 id="12">12</h3>
+<p>Let me see if you can use those probabilities. I'm interested in 391. Remember, I gave it a probability of 0.30.</p>
+<p>If I run that same prompt 200 times, about how many answers would you expect to have 391? And which fiscal year did that number come from?</p>
+<p>That's Exercise 1-3 on the course website. Then do Lab 1-1. I'll use Gemini in the walkthrough. You can use Gemini, ChatGPT, or another chat AI you already use. Come back for Part 4 when you're done.</p>
+<h2 id="part-4">Part 4</h2>
+<h3 id="13">13</h3>
+<p>I would expect about 60. Take 0.30 times 200. And 391 was Apple's fiscal 2024 number.</p>
+<p>Now how did the model learn to do this in the first place? Think about the little exercise I just gave you. I stopped at the dollar sign. The nice thing about training is, if I took that sentence out of a report, I already have the rest of the sentence.</p>
+<p>So you take a very large amount of text. You hide the last word in a piece of it. The model gives you a probability for each possible word. Then you show it the actual word. It adjusts some numbers inside the model to give that word a higher probability next time.</p>
+<p>Those numbers are called parameters. And if you go to the 3Blue1Brown reading, you'll see the scale we're talking about. Many, many trillions of examples.</p>
+<h3 id="14">14</h3>
+<p>Now, if I give you the first half of a sentence and you can finish it for me, does that make you a good teaching assistant?</p>
+<p>Well, maybe. If I ask you a question, I'd like you to answer my question. You could just as easily give me another question.</p>
+<p>So look at the two steps on the 3Blue1Brown page. Step 1 is learning to predict text from a very large collection of text. In Step 2, people tune the model to respond like a helpful assistant.</p>
+<p>That's part of the reason it sounds so helpful and so sure of itself. Did anybody go back to Apple's report and check the year just because we did that tuning? No.</p>
+<h3 id="15">15</h3>
+<p>Let me ask you something. Suppose I tell the AI, you gave me the wrong year. It comes right back and says, you're absolutely right. And it gives me the right year. Did I just retrain the model?</p>
+<p>During training, the model learns. The company does that before it releases the model, and the parameters change.</p>
+<p>When you actually use the model, every time you send it a prompt, that's inference. The parameters stay fixed. So what changed when I corrected it? Well, now my correction is part of the conversation. It has what it learned in training, plus the text it's reading now.</p>
+<p>Whether the company can use your chat to train a future model is a different question. We'll look at the privacy settings in Week 2.</p>
+<h3 id="16">16</h3>
+<p>Now, some of you are going to come back from the 3Blue1Brown reading and say, wait a minute, he says the model is deterministic. You just told us it's probabilistic.</p>
+<p>Okay, let's separate two things. Keep the parameters fixed, give the model exactly the same input, and in principle you get the same probabilities. Then the app picks a word. That's where the chance comes in.</p>
+<p>So why don't we just turn off the random picking? Well, look at what happened on real servers. In 2025, Thinking Machines Lab sent one model the same prompt 1,000 times. Tell me about Richard Feynman. They turned the random picking off. Just take the top choice.</p>
+<p>How many different answers did they get? 80 different answers. All 1,000 matched for the first 102 tokens. Then 992 said he was born in Queens, New York, and eight said New York City.</p>
+<p>The servers group requests together. The batch size can change the arithmetic ever so slightly. Their fix made all 1,000 answers identical. It also ran slower.</p>
+<p>So if you want me to be able to reproduce your calculation, send me the spreadsheet. Your chat can't promise me the same answer twice.</p>
+<h3 id="17">17</h3>
+<p>Let me show you the difference with Apple. You go to SEC EDGAR. That's a database of company filings. You open Apple's 10-K, and I open the same filing. The number's the same every time, and you can show me exactly where you got it.</p>
+<p>Now take an LLM with search turned off. What it learned about Apple is all mixed together in those parameters. It predicts likely words. The answer can change from one run to the next, and with no source shown, which row of which report did it use?</p>
+<p>That's how you can get those nearby years mixed up. Both 416 and 391 ought to look familiar to you by now.</p>
+<h3 id="18">18</h3>
+<p>Okay, let me come back to tokens. Suppose I give you a reading and you want to put the whole thing into the chat. You can tell me how many words you have. The model counts tokens. Remember, a token can be a word or just part of one.</p>
+<p>For ordinary English, OpenAI Help gives you a way to estimate it. One token is about four characters. The one I find easier to use is 100 tokens for about 75 words. It's a rough estimate.</p>
+<h3 id="19">19</h3>
+<p>Let's say I give you a 1,500-word reading. How many groups of 75 words do you have? 1,500 divided by 75 gives you twenty. A hundred tokens for each group, so times 100, you get about 2,000 tokens.</p>
+<p>Why should you care? AI tools count tokens, put limits on them, and can charge you by the token. The most tokens a model can read at one time is its context window.</p>
+<p>Now, do I get that whole window for my reading? Well, your prompt takes up some of it. The chat so far takes up some of it. The app's instructions take up some of it, too.</p>
+<p>If we keep talking and I keep putting in more material, some of the oldest text can get pushed out. So do that math before you put a long reading into a long conversation.</p>
+<h3 id="20">20</h3>
+<p>Let me give you a 3,000-word reading this time. Same estimate, 75 words for every 100 tokens. About how many tokens am I asking the model to read?</p>
+<p>Work that out for Exercise 1-4 on the course website. Then do Lab 1-2. Come back for Part 5 when you're done.</p>
+<h2 id="part-5">Part 5</h2>
+<h3 id="21">21</h3>
+<p>You had twice as many words, so you ought to have twice as many tokens, roughly. Take 3,000 divided by 75, times 100. About 4,000 tokens.</p>
+<p>Now, there's another limit that matters quite a bit in finance. Suppose I'm training a model. At some point I have to stop collecting the training material. That specific date is the training cutoff. Anything published after that date wasn't in that training data.</p>
+<p>Can I still ask it a question about something that happened yesterday? Sure. It still predicts what comes next. Unless it's been tuned to tell you it doesn't know, it may just keep going.</p>
+<p>Let me give you a concrete example. Pull up Apple's 10-K on SEC EDGAR. The fiscal year ended September 26, 2026. Apple's revenue was 478.8 billion dollars. The number in the filing is in millions, so you'll see 478,834 million dollars.</p>
+<h3 id="22">22</h3>
+<p>Okay, leave that report open on your screen. Now suppose my model's training stopped before the report came out. I turn off web search and I don't paste the report into the chat.</p>
+<p>I ask it, what was Apple's revenue for fiscal 2026? How would it know? It couldn't have seen that report in training.</p>
+<p>If it saw the previous report, it might tell me 416 billion dollars. Now, you know something my analyst at the bank didn't catch. That's the fiscal 2025 number.</p>
+<p>Read that answer by itself. It sounds perfectly reasonable. When the AI presents something false as a fact like that, we call it a hallucination.</p>
+<h3 id="23">23</h3>
+<p>So you might say, okay, tell me the cutoff date and I'll just ask about things that happened before then. Am I okay?</p>
+<p>Well, think about the two cases. In one case, the model never saw the report. In the other case, let's give it both reports in training. What's it doing when I ask my question? It's still predicting words.</p>
+<p>Remember how often we got 391 when we asked about fiscal 2025? You can have the information in the training data and still get the wrong answer.</p>
+<h3 id="24">24</h3>
+<p>What if I just let it search the web? You can do that with Gemini, for example. When it searches, it reads web pages, and sometimes it puts links right underneath the answer.</p>
+<p>Now you have something you can check for yourself. Click the link. Which year are you looking at? You can be on Apple's own website, looking at a perfectly good annual report, and still be off by a year.</p>
+<p>So search helps. It can still pick the wrong page or pull the number from the wrong year. And if there's no source shown, where did that number come from?</p>
+<h3 id="25">25</h3>
+<p>Let's try a different company. I ask the AI for Coca-Cola's dividends per share for 2024. It gives me a number. I look underneath the answer. No source links.</p>
+<p>Did it predict that number? Did it go look it up? And if you're going to put that number in the note you send me, what do you do next?</p>
+<p>That's Exercise 1-5 on the course website. Come back for Part 6.</p>
+<h2 id="part-6">Part 6</h2>
+<h3 id="26">26</h3>
+<p>I can't tell. If you told me it looked it up, my question would be, how do you know? And if you told me it just predicted the number, I'd ask you exactly the same question.</p>
+<p>So let me go to Coca-Cola's investor page, or I can pull up the 10-K. I'd check the year, and I'd make sure I'm looking at dividends per share.</p>
+<p>Let's go back to that client note. Here's the AI answer. Find the source. Check the period the number covers and the date on the document. Only then would I use it.</p>
+<p>A fluent answer is not a checked answer. In Week 3 we'll actually trace a number all the way back to its source and its date.</p>
+<h3 id="27">27</h3>
+<p>Suppose a friend of yours says, well, you've been taking this AI in Finance class. How does this thing work?</p>
+<p>I'll give you three sentences. Tell your friend how the AI came up with the answer, why it can be wrong, and what you check before you use it. Work in these three words. Prompt, inference, and probabilistic.</p>
+<p>Try saying it out loud. No notes. That's Exercise 1-6 on the course website. Then do the dividend check in Lab 1-3 and come back for Part 7.</p>
+<h2 id="part-7">Part 7</h2>
+<h3 id="28">28</h3>
+<p>Here's how I might say it. During inference, the model reads my prompt and predicts the answer one token at a time. It's probabilistic, so it can give me a very convincing answer with the wrong number in it. Before I use that number, I check it against the original source and the date.</p>
+<p>If you said that a little differently, that's fine. I want to hear how you would explain it.</p>
+<p>Now, before Week 2, there are three things I'd like you to do. First, use the tutor prompt on the week page to study the three readings, one chat for each. Keep a screenshot or a share link for each chat.</p>
+<p>Second, submit the Lab 01 checkout quiz in the LMS. Third, keep that chat from Lab 01. Next week we're going to open it up again in the same app.</p>
+<p>In Lab 02, we'll look at your settings, decide what to leave out of a prompt, and give the AI some context so it can help you learn. I'll see you then.</p>
+</div></main>
+<dialog class="player" aria-label="Video"><div class="p-top"><h2></h2><button class="p-x" type="button" aria-label="Close the video">&times;</button></div><div class="p-v"></div><div class="p-bot"><p></p><button class="btn" type="button">Close</button></div></dialog>
+<script src="../site.js"></script>
+</body></html>
