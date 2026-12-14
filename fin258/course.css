@@ -87,3 +87,12 @@ footer{gap:14px}
 footer span{width:100%}
 }
 @media(max-width:500px){.play{display:none}.name{font-size:20px}nav{gap:11px}button{gap:8px}.wrap{width:calc(100% - 32px)}}
+
+.instructor{display:inline-flex;align-items:center;gap:14px;margin:0 0 24px;text-decoration:none;color:var(--paper)}
+.instructor img{border-radius:50%;border:1px solid var(--gold);object-fit:cover;flex:none}
+.instructor strong{font-weight:600}
+.instructor strong span{color:var(--gold);font-size:13px}
+.instructor small{display:block;font-size:13px;color:#d4e0d6;line-height:1.45}
+.instructor:hover,.instructor:focus-visible{color:var(--gold)}
+.instructor:hover strong{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:500px){.instructor small{font-size:12px}.instructor img{width:52px;height:52px}}
