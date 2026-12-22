@@ -47,9 +47,9 @@ button[data-year="2024"][aria-pressed=true]{background:#d6e8da}
 button[data-year="2024"][aria-pressed=true] i:before{background:#116345}
 #result:not(:empty){font-size:15px;margin:13px 0;font-weight:500}
 .source{font-size:12px;color:var(--muted)}
-#videos{grid-template-columns:4fr 6fr;padding:72px 0}
-#videos h2{margin:15px 0 20px}
-#videos p:not(.label){margin-bottom:17px;max-width:42ch;color:var(--muted)}
+.videos{grid-template-columns:4fr 6fr;padding:72px 0}
+.videos h2{margin:15px 0 20px}
+.videos p:not(.label){margin-bottom:17px;max-width:42ch;color:var(--muted)}
 .playlist{color:var(--rust);gap:9px;padding:10px 0}
 .playlist:hover{text-decoration:underline}
 ol{padding:0;list-style:none;border-top:2px solid var(--ink)}
@@ -69,12 +69,12 @@ footer span{margin-right:auto}
 @media(max-width:1000px){.wrap{width:calc(100% - 56px)}.columns{gap:30px}.button{margin-right:12px}li,li a:first-child{gap:12px}.study div{gap:12px}}
 @media(max-width:790px){
 .wrap{width:min(590px,calc(100% - 40px))}
-.columns,#videos{grid-template-columns:1fr;gap:32px}
+.columns,.videos{grid-template-columns:1fr;gap:32px}
 .hero .columns{padding:42px 0}
 h1{font-size:clamp(48px,12vw,74px)}
 .summary{margin-bottom:23px}
 .study div{flex-direction:column}
-#videos{padding:44px 0}
+.videos{padding:44px 0}
 header{padding:18px 0;gap:12px;flex-wrap:wrap}
 nav{gap:18px;font-size:13px}
 .name{font-size:22px}
@@ -96,3 +96,5 @@ footer span{width:100%}
 .instructor:hover,.instructor:focus-visible{color:var(--gold)}
 .instructor:hover strong{text-decoration:underline;text-underline-offset:4px}
 @media(max-width:500px){.instructor small{font-size:12px}.instructor img{width:52px;height:52px}}
+.videos+.videos{border-top:1px solid var(--rule)}
+.study div+div{margin-top:-13px}

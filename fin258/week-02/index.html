@@ -1,0 +1,645 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Week 2: Set Up AI for Learning; Tool Calling</title><link rel="icon" href="data:,"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=IBM+Plex+Mono&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" media="print" onload="this.media='all'"><link rel="stylesheet" href="../site.css"></head>
+<body>
+<header class="bar"><div class="bar-in"><a class="brand" href="../index.html">AI in Finance<span>FIN 25800</span></a><nav><a href="../week-01/index.html">Week 1</a><a href="lab-02-set-up-for-learning.html">Lab 02</a><a href="../week-03/index.html">Week 3</a></nav></div></header>
+<div class="hero"><div class="hero-in"><p class="wk">Week 2</p><h1>Set Up AI for Learning; Tool Calling</h1><div class="inout"><div><h2>You arrive with</h2><p>a plain-words answer to &quot;how did the AI produce that?&quot;, and your chat
+from Lab 01.</p>
+</div><div><h2>You leave with</h2><p>an AI you have set up yourself: you know its settings, you know what
+never goes into a prompt, and you can write a prompt with context. You can also say when
+the AI called a tool and when it predicted. Week 3 sets it up for work.</p>
+<p><strong>Ask, try, verify.</strong> Ask each AI how to find its training control on your device. Try the
+directions without changing anything. Read the setting yourself.</p>
+</div></div></div></div><aside class="popnote" data-test="../popup-test.html"><div class="popnote-in"><p><strong>Allow popups for this lesson.</strong> Each exercise, lab and reading opens in a popup window, so this page stays open.</p><button class="btn quiet" type="button" data-poptest>Test a popup</button></div></aside><div class="strip"><div class="strip-in"><span class="count" aria-live="polite"></span><span class="meter"><i></i></span><button class="btn" type="button">Start</button></div></div><div class="frame"><aside class="side"><p>On this page</p><a href="#path">Your path</a><a href="#why-this-matters">Why this matters</a><a href="#your-week">Your week</a><a href="#your-accounts">Your accounts</a><a href="#read">Read</a><a href="#study-the-readings-with-an-ai-tutor">Study the readings with an AI tutor</a><a href="#1-settings-what-the-company-does-with-your-chats">1. Settings: what the company does with your chats</a><a href="#2-what-never-goes-into-a-prompt">2. What never goes into a prompt</a><a href="#3-a-prompt-with-context">3. A prompt with context</a><a href="#4-tools-did-it-predict-or-did-it-call-a-tool">4. Tools: did it predict, or did it call a tool?</a><a href="#5-what-this-means-for-you">5. What this means for you</a><a href="#words-for-this-week">Words for this week</a><a href="#before-week-3--do-these">Before Week 3 — do these</a></aside><main class="main"><section id="path"><h2>Your path</h2><div class="path-intro"><p>The videos are by Dr. Zhang. Their narration is on the course website as text too. The
+exercises on this page are ungraded. Write your answer down first. Then open the answer.</p>
+</div><ol class="rail" data-week="w02"><li class="stn locked" data-id="part-1" data-kind="video" data-name="Part 1"><span class="node"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg></span><div class="card"><button class="head" type="button" aria-expanded="false"><span class="t">Part 1</span><span class="d">The intern&#x27;s story</span><span class="s"></span></button><div class="body"><div class="acts"><button class="btn" type="button" data-play data-title="Week 2, part 1: the intern&#x27;s story" data-yt="IbNSvrrDnP0"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg> Play part 1</button><span class="also"><a href="video-narration.html#part-1">Read part 1 as text</a> (a popup window)</span><button class="btn quiet" type="button" data-mark>I read it</button></div></div></div></li><li class="stn locked" data-id="quiz-2-1" data-kind="quiz" data-name="Exercise 2-1"><span class="node"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.2 5.6a2.9 2.9 0 1 1 4.3 2.5c-.9.5-1.4 1-1.4 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="8" cy="13" r="1.1" fill="currentColor"/></svg></span><div class="card"><button class="head" type="button" aria-expanded="false"><span class="t">Exercise 2-1</span><span class="d">Ungraded exercise. Write your answer, then see ours.</span><span class="s"></span></button><div class="body"><div class="q"><p>Look at the chat AI you used in Lab 01. Does the company keep your chats? Can
+it use them to train its next model? Where in the app would you look? &quot;I don't know&quot; is an
+honest answer today.</p>
+</div><div class="acts"><a class="btn" href="quiz-2-1.html">Open Exercise 2-1</a><span class="also">Opens in a popup window.</span></div></div></div></li><li class="stn locked" data-id="part-2" data-kind="video" data-name="Part 2"><span class="node"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg></span><div class="card"><button class="head" type="button" aria-expanded="false"><span class="t">Part 2</span><span class="d">The training setting in each app</span><span class="s"></span></button><div class="body"><div class="acts"><button class="btn" type="button" data-play data-title="Week 2, part 2: the training setting in each app" data-yt="0A-ffhZxbTs"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg> Play part 2</button><span class="also"><a href="video-narration.html#part-2">Read part 2 as text</a> (a popup window)</span><button class="btn quiet" type="button" data-mark>I read it</button></div></div></div></li><li class="stn locked" data-id="quiz-2-2" data-kind="quiz" data-name="Exercise 2-2"><span class="node"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.2 5.6a2.9 2.9 0 1 1 4.3 2.5c-.9.5-1.4 1-1.4 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="8" cy="13" r="1.1" fill="currentColor"/></svg></span><div class="card"><button class="head" type="button" aria-expanded="false"><span class="t">Exercise 2-2</span><span class="d">Ungraded exercise. Write your answer, then see ours.</span><span class="s"></span></button><div class="body"><div class="q"><p>You turn History off in Gemini. Does that mean nobody at Google can ever see
+what you type from now on? Answer yes or no, and say why.</p>
+</div><div class="acts"><a class="btn" href="quiz-2-2.html">Open Exercise 2-2</a><span class="also">Opens in a popup window.</span></div></div></div></li><li class="stn locked" data-id="lab-2-1" data-kind="lab" data-name="Lab 2-1"><span class="node"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 1.5h4M6.6 1.5v4.2L2.8 12.6a1.3 1.3 0 0 0 1.1 1.9h8.2a1.3 1.3 0 0 0 1.1-1.9L9.4 5.7V1.5M4.6 10h6.8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div class="card"><button class="head" type="button" aria-expanded="false"><span class="t">Lab 2-1</span><span class="d">Reopen, and settings</span><span class="s"></span></button><div class="body"><p>Do the task. This page stays open and keeps your place.</p><div class="acts"><a class="btn" href="lab-02-set-up-for-learning.html#lab-2-1-reopen">Open Lab 2-1</a><button class="btn quiet" type="button" data-done>I finished Lab 2-1</button><span class="also">Opens in a popup window.</span></div></div></div></li><li class="stn locked" data-id="part-3" data-kind="video" data-name="Part 3"><span class="node"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg></span><div class="card"><button class="head" type="button" aria-expanded="false"><span class="t">Part 3</span><span class="d">What never goes into a prompt</span><span class="s"></span></button><div class="body"><div class="acts"><button class="btn" type="button" data-play data-title="Week 2, part 3: what never goes into a prompt" data-yt="46z6S4-pdj0"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg> Play part 3</button><span class="also"><a href="video-narration.html#part-3">Read part 3 as text</a> (a popup window)</span><button class="btn quiet" type="button" data-mark>I read it</button></div></div></div></li><li class="stn locked" data-id="quiz-2-3" data-kind="quiz" data-name="Exercise 2-3"><span class="node"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.2 5.6a2.9 2.9 0 1 1 4.3 2.5c-.9.5-1.4 1-1.4 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="8" cy="13" r="1.1" fill="currentColor"/></svg></span><div class="card"><button class="head" type="button" aria-expanded="false"><span class="t">Exercise 2-3</span><span class="d">Ungraded exercise. Write your answer, then see ours.</span><span class="s"></span></button><div class="body"><div class="q"><p>A classmate is about to send this prompt: &quot;Here is my bank login so you can
+see my spending. My sister's salary is $48,000. I spend about $300 a month on food. Is that
+a lot for a student?&quot; What comes out, and what stays?</p>
+</div><div class="acts"><a class="btn" href="quiz-2-3.html">Open Exercise 2-3</a><span class="also">Opens in a popup window.</span></div></div></div></li><li class="stn locked" data-id="part-4" data-kind="video" data-name="Part 4"><span class="node"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg></span><div class="card"><button class="head" type="button" aria-expanded="false"><span class="t">Part 4</span><span class="d">A prompt with context</span><span class="s"></span></button><div class="body"><div class="acts"><button class="btn" type="button" data-play data-title="Week 2, part 4: a prompt with context" data-yt="QKF1FgyLcTg"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg> Play part 4</button><span class="also"><a href="video-narration.html#part-4">Read part 4 as text</a> (a popup window)</span><button class="btn quiet" type="button" data-mark>I read it</button></div></div></div></li><li class="stn locked" data-id="quiz-2-4" data-kind="quiz" data-name="Exercise 2-4"><span class="node"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.2 5.6a2.9 2.9 0 1 1 4.3 2.5c-.9.5-1.4 1-1.4 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="8" cy="13" r="1.1" fill="currentColor"/></svg></span><div class="card"><button class="head" type="button" aria-expanded="false"><span class="t">Exercise 2-4</span><span class="d">Ungraded exercise. Write your answer, then see ours.</span><span class="s"></span></button><div class="body"><div class="q"><p>Start with a bare prompt: &quot;What is a fiscal year?&quot; Add the four parts: who you
+are, what you already know, what you want back, and how you will check it.</p>
+</div><div class="acts"><a class="btn" href="quiz-2-4.html">Open Exercise 2-4</a><span class="also">Opens in a popup window.</span></div></div></div></li><li class="stn locked" data-id="lab-2-2" data-kind="lab" data-name="Lab 2-2"><span class="node"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 1.5h4M6.6 1.5v4.2L2.8 12.6a1.3 1.3 0 0 0 1.1 1.9h8.2a1.3 1.3 0 0 0 1.1-1.9L9.4 5.7V1.5M4.6 10h6.8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div class="card"><button class="head" type="button" aria-expanded="false"><span class="t">Lab 2-2</span><span class="d">Context</span><span class="s"></span></button><div class="body"><p>Do the task. This page stays open and keeps your place.</p><div class="acts"><a class="btn" href="lab-02-set-up-for-learning.html#lab-2-2-context">Open Lab 2-2</a><button class="btn quiet" type="button" data-done>I finished Lab 2-2</button><span class="also">Opens in a popup window.</span></div></div></div></li><li class="stn locked" data-id="part-5" data-kind="video" data-name="Part 5"><span class="node"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg></span><div class="card"><button class="head" type="button" aria-expanded="false"><span class="t">Part 5</span><span class="d">Tools, and how to read the screen</span><span class="s"></span></button><div class="body"><div class="acts"><button class="btn" type="button" data-play data-title="Week 2, part 5: tools, and how to read the screen" data-yt="8a3mEGgBEhs"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg> Play part 5</button><span class="also"><a href="video-narration.html#part-5">Read part 5 as text</a> (a popup window)</span><button class="btn quiet" type="button" data-mark>I read it</button></div></div></div></li><li class="stn locked" data-id="quiz-2-5" data-kind="quiz" data-name="Exercise 2-5"><span class="node"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.2 5.6a2.9 2.9 0 1 1 4.3 2.5c-.9.5-1.4 1-1.4 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="8" cy="13" r="1.1" fill="currentColor"/></svg></span><div class="card"><button class="head" type="button" aria-expanded="false"><span class="t">Exercise 2-5</span><span class="d">Ungraded exercise. Write your answer, then see ours.</span><span class="s"></span></button><div class="body"><div class="q"><p>You ask an AI for a company's revenue. The answer has a Sources button, and
+the AI says it searched the web. Is the number now checked? What do you do?</p>
+</div><div class="acts"><a class="btn" href="quiz-2-5.html">Open Exercise 2-5</a><span class="also">Opens in a popup window.</span></div></div></div></li><li class="stn locked" data-id="part-6" data-kind="video" data-name="Part 6"><span class="node"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg></span><div class="card"><button class="head" type="button" aria-expanded="false"><span class="t">Part 6</span><span class="d">Three cautions, and a page you do not understand</span><span class="s"></span></button><div class="body"><div class="acts"><button class="btn" type="button" data-play data-title="Week 2, part 6: three cautions, and a page you do not understand" data-yt="lzDQcq5dNjY"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg> Play part 6</button><span class="also"><a href="video-narration.html#part-6">Read part 6 as text</a> (a popup window)</span><button class="btn quiet" type="button" data-mark>I read it</button></div></div></div></li><li class="stn locked" data-id="quiz-2-6" data-kind="quiz" data-name="Exercise 2-6"><span class="node"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.2 5.6a2.9 2.9 0 1 1 4.3 2.5c-.9.5-1.4 1-1.4 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="8" cy="13" r="1.1" fill="currentColor"/></svg></span><div class="card"><button class="head" type="button" aria-expanded="false"><span class="t">Exercise 2-6</span><span class="d">Ungraded exercise. Write your answer, then see ours.</span><span class="s"></span></button><div class="body"><div class="q"><p>In three sentences, tell a friend how you set up an AI before you ask, and
+how you tell whether it predicted or called a tool. Use these words: setting, context,
+tool call. Say it out loud, with no notes.</p>
+</div><div class="acts"><a class="btn" href="quiz-2-6.html">Open Exercise 2-6</a><span class="also">Opens in a popup window.</span></div></div></div></li><li class="stn locked" data-id="lab-2-3" data-kind="lab" data-name="Lab 2-3"><span class="node"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 1.5h4M6.6 1.5v4.2L2.8 12.6a1.3 1.3 0 0 0 1.1 1.9h8.2a1.3 1.3 0 0 0 1.1-1.9L9.4 5.7V1.5M4.6 10h6.8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div class="card"><button class="head" type="button" aria-expanded="false"><span class="t">Lab 2-3</span><span class="d">Tools, and a page of
+your own</span><span class="s"></span></button><div class="body"><p>Do the task. This page stays open and keeps your place.</p><div class="acts"><a class="btn" href="lab-02-set-up-for-learning.html#lab-2-3-tools">Open Lab 2-3</a><button class="btn quiet" type="button" data-done>I finished Lab 2-3</button><span class="also">Opens in a popup window.</span></div></div></div></li><li class="stn locked" data-id="part-7" data-kind="video" data-name="Part 7"><span class="node"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg></span><div class="card"><button class="head" type="button" aria-expanded="false"><span class="t">Part 7</span><span class="d">What to do before Week 3</span><span class="s"></span></button><div class="body"><div class="acts"><button class="btn" type="button" data-play data-title="Week 2, part 7: what to do before Week 3" data-yt="N2ya-B6mAAE"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg> Play part 7</button><span class="also"><a href="video-narration.html#part-7">Read part 7 as text</a> (a popup window)</span><button class="btn quiet" type="button" data-mark>I read it</button></div></div></div></li></ol><div class="finish"><h3>The path is done</h3><p>Then go on with step 2 of &quot;Your week&quot;: the reading list.</p><a class="btn go" href="#read">Go to the reading list</a></div><p class="reset"><button type="button">Start this path over</button> (clears your place and your answers in this browser).</p></section>
+<section id="why-this-matters"><h2>Why this matters</h2><div class="prose"><p>A summer intern at an investment firm has a long client file to summarize. The intern
+pastes the whole file into a chat AI on a personal account: the client's name, the account
+number, the holdings. The summary comes back in seconds, and it is good.</p>
+<p>The intern never opened the app's settings. On that account, the company that makes the AI
+may keep the chat, a person at that company may read it, and it may be used to train the
+next model. The client's information has left the firm, and nobody decided that it should.</p>
+<p>Last week you learned how the AI produces an answer. This week you set it up before you
+ask. Three things are yours to set: its settings, what you keep out of a prompt, and the
+context you put in. Then you learn to read the screen: did the AI predict the answer, or
+did it call a tool?</p>
+</div></section>
+<section id="your-week"><h2>Your week</h2><div class="prose"><p><a href="../resources/grading.html">What earns credit</a> · <a href="../resources/privacy.html">Sharing work safely</a>.
+Prefer cropped screenshots in the LMS. Follow the private route wherever a video
+mentions a public link and your work needs to stay private.</p>
+<p>The week is a path. Do the steps in order. The video comes in seven parts. Each part ends
+by sending you here, to an ungraded exercise or a lab task. Do it before you start the next part.</p>
+<ol>
+<li>Follow the path below: the seven video parts, Exercise 2-1 to Exercise 2-6, and Lab 2-1 to Lab 2-3.</li>
+<li>Read the reading list.</li>
+<li>Study the readings with an AI tutor: two chats, one for readings 1 to 3 and one for readings 4 to 7 (the steps below).</li>
+<li>Submit the <a href="lab-02-set-up-for-learning.html">Lab 02</a> checkout quiz in the LMS.</li>
+<li>Take the Week 2 quiz in the LMS: 25 questions.</li>
+<li>Practice.</li>
+</ol>
+<p>Practice: close the AI and your notes. Explain each word in &quot;Words for this week&quot; out
+loud. Then take one question from another course and write it twice: bare, and with the
+four parts of context from section 3.</p>
+</div></section>
+<section id="your-accounts"><h2>Your accounts</h2><div class="prose"><div class="scroll"><table>
+<thead>
+<tr>
+<th>Account</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Google (Gemini)</td>
+<td>You used it in Week 1</td>
+</tr>
+<tr>
+<td>One more AI at Pro or Plus level: ChatGPT or Claude</td>
+<td>Required. Have it before Lab 2-1: the lab sends one request to both AIs</td>
+</tr>
+<tr>
+<td>GitHub</td>
+<td>Week 5 sets up GitHub with you. Nothing to do yet</td>
+</tr>
+</tbody>
+</table></div>
+<p>The walkthroughs use Gemini. Your second AI gets the same prompts.</p>
+</div></section>
+<section id="read"><h2>Read</h2><div class="prose"><p class="popline">Each reading opens in a popup window.</p><p>The Week 2 quiz is drawn from these readings, this page and the video. Read all of them,
+whichever AI you use. They are help pages: short, and written for users.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>Reading</th>
+<th>What to read</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Google, &quot;Gemini Apps Privacy Hub&quot;. Start here: <a href="https://support.google.com/gemini/answer/13594961" target="_blank" rel="noopener">https://support.google.com/gemini/answer/13594961</a></td>
+<td>Look for data use, controls, retention and human review. Find what History controls, what happens when it is off and how temporary chats are handled.</td>
+</tr>
+<tr>
+<td>2</td>
+<td>OpenAI Help, &quot;Data controls in ChatGPT&quot;. Start here: <a href="https://help.openai.com/en/articles/7730893-data-controls-faq" target="_blank" rel="noopener">https://help.openai.com/en/articles/7730893-data-controls-faq</a></td>
+<td>From the top through &quot;Temporary chat&quot;, then the &quot;FAQ&quot; at the end. Skim the Codex part; it is for programmers. Skip the parts between &quot;Temporary chat&quot; and &quot;FAQ&quot;</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Anthropic Privacy Center, two short articles: &quot;Is my data used for model training?&quot; <a href="https://privacy.claude.com/en/articles/10023580-is-my-data-used-for-model-training" target="_blank" rel="noopener">https://privacy.claude.com/en/articles/10023580-is-my-data-used-for-model-training</a> and &quot;How do I change my model improvement privacy settings?&quot; <a href="https://privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings" target="_blank" rel="noopener">https://privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings</a></td>
+<td>Both, whole</td>
+</tr>
+<tr>
+<td>4</td>
+<td>OpenAI Help, &quot;Does ChatGPT tell the truth?&quot;. Start here: <a href="https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth" target="_blank" rel="noopener">https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth</a></td>
+<td>The whole article</td>
+</tr>
+<tr>
+<td>5</td>
+<td>OpenAI Help, &quot;Searching the web with ChatGPT&quot;. Start here: <a href="https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt" target="_blank" rel="noopener">https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt</a></td>
+<td>&quot;Overview&quot;, &quot;Search the web&quot;, &quot;Review sources and results&quot;, and &quot;Information shared with search providers&quot;. Skip &quot;Availability&quot; and &quot;Troubleshoot web search&quot;. Stop at &quot;Location&quot;</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Claude Help Center, &quot;Enable and use web search&quot;. Start here: <a href="https://support.claude.com/en/articles/10684626-enable-and-use-web-search" target="_blank" rel="noopener">https://support.claude.com/en/articles/10684626-enable-and-use-web-search</a></td>
+<td>&quot;How web search works&quot;, &quot;During a search&quot;, &quot;Tips for effective use&quot; and &quot;Limitations&quot;</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Google, &quot;View related sources from Gemini Apps&quot;. Start here: <a href="https://support.google.com/gemini/answer/14143489" target="_blank" rel="noopener">https://support.google.com/gemini/answer/14143489</a></td>
+<td>The whole page</td>
+</tr>
+<tr>
+<td>8</td>
+<td>This page, sections 1 to 5 and &quot;Words for this week&quot;</td>
+<td>All of it</td>
+</tr>
+</tbody>
+</table></div>
+<p>What to look for:</p>
+<ul>
+<li><strong>Readings 1 to 3, the settings:</strong> the name of the setting that decides whether your
+chats are used to train models, and where it is; what changes when you turn it off, and
+what does not; how long chats are kept, and how long reviewed chats are kept; who can
+read them; whether the setting covers your phone too; what a temporary chat is; what
+happens when you click thumbs up or thumbs down.</li>
+<li><strong>Reading 4:</strong> what a hallucination is, with its examples; the table of tools and what
+each does (this course uses the first two); what &quot;knowledge cutoff&quot; means for an answer
+when no tool is used; what the AI can say about its own text; the practical tips.</li>
+<li><strong>Readings 5 to 7, search:</strong> when the AI searches on its own and how you ask it to;
+what you see while it searches; what a citation is and where the Sources button is; what
+it means when there is no Sources button; why a cited answer can still be wrong; what
+the AI sends to other search companies.</li>
+</ul>
+<p>These pages change often: Google and OpenAI both changed theirs in the week this page was
+written. This page reports what they said on November 27, 2026. In Lab 02 you look at your
+own screen and write down what it says.</p>
+</div></section>
+<section id="study-the-readings-with-an-ai-tutor"><h2>Study the readings with an AI tutor</h2><div class="prose"><p>Read first. Then let an AI tutor ask you questions. This week you add context to the
+request: one line about you and what you already know. Section 3 explains why that helps.</p>
+<ol>
+<li>
+<p>Open <a href="https://gemini.google.com/" target="_blank" rel="noopener">Gemini</a>, or your second AI.</p>
+</li>
+<li>
+<p>Send this request. Fill in the brackets:</p>
+<blockquote>
+<p>I am a first-year finance major. I just read [titles and links]. I already know what
+an LLM, a prompt and a training cutoff are. Be my tutor. Do not explain the readings
+to me. Ask me one question at a time to find out what I understood. If my answer is
+wrong, give me a hint, not the answer. After 8 questions, list what I got right and
+what I should reread. For each point on your list, name the reading and the section
+where I can check it.</p>
+</blockquote>
+</li>
+<li>
+<p>Answer each question yourself. Do not open the readings while you answer.</p>
+</li>
+<li>
+<p>Read the tutor's list. Check each point against the reading and section it names. The
+tutor can be wrong too.</p>
+</li>
+<li>
+<p>Save a screenshot or a share link of the chat.</p>
+</li>
+</ol>
+<p>Use two chats: one for readings 1 to 3 (the settings), one for readings 4 to 7 (the tools).
+That makes two screenshots or links. You submit both in the Lab 02 checkout.</p>
+</div></section>
+<section id="1-settings-what-the-company-does-with-your-chats"><h2>1. Settings: what the company does with your chats</h2><div class="prose"><p>A <strong>setting</strong> is a choice in the app that you can change. Your <strong>chat history</strong> is the list
+of your past chats that the app keeps.</p>
+<p>Week 1 said your chat does not retrain the model on the spot: at inference the parameters
+stay fixed. That is still true. The company can save your chats, though, and use them later
+when it trains its next model. Each app has a setting for that. Here is what each company's
+page said on November 27, 2026.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>App</th>
+<th>The setting</th>
+<th>How to find it</th>
+<th>What the company's page says</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gemini</td>
+<td>History, and on the same screen a box for chat content</td>
+<td>Ask Gemini where to find both controls on your account. Compare with reading 1</td>
+<td>&quot;If you're 18 or over, History is on by default.&quot; When it is on, your chats are saved, and Google uses them to provide, protect and improve its services &quot;with the help of human reviewers&quot;. &quot;Depending on your settings, Google also uses your history to train generative AI models&quot;: the box for chat content is that setting. History older than 18 months is auto-deleted unless you change that</td>
+</tr>
+<tr>
+<td>ChatGPT</td>
+<td>Improve the model for everyone</td>
+<td>Ask ChatGPT where it is (Lab 02); reading 2 is OpenAI's own page</td>
+<td>The setting decides &quot;whether your conversations help train OpenAI models&quot;. On personal Free, Plus and Pro accounts, &quot;data sharing is enabled by default&quot;. Turning the setting off &quot;does not delete or hide saved chats&quot;</td>
+</tr>
+<tr>
+<td>Claude</td>
+<td>Help improve our AI models (the page's wording)</td>
+<td>Ask Claude where it is (Lab 02); reading 3 is Anthropic's own page</td>
+<td>Anthropic uses your chats to improve its models if &quot;you choose to allow&quot; it. You can turn the setting off or on at any time</td>
+</tr>
+</tbody>
+</table></div>
+<p>Three things the pages add:</p>
+<ul>
+<li><strong>Off does not mean unseen.</strong> Google: &quot;Even if Gemini History is turned off, future
+chats will still be saved for around 2 months and used to respond to you, process your
+feedback, and protect Google, its users, and the public, with help from human
+reviewers.&quot; Anthropic: a conversation flagged for safety review may still be used.</li>
+<li><strong>Feedback sends the chat.</strong> In all three apps, a thumbs up or thumbs down sends chat
+content to the company, and the company may use it to improve its models, even with the
+training setting off.</li>
+<li><strong>A temporary chat</strong> is a chat in a separate mode that the company says it does not use
+to train its models. Gemini and ChatGPT call it a temporary chat; Claude calls it an
+incognito chat. It is still kept for a while: Google keeps a temporary chat with your
+account for around two months, and OpenAI may keep one for up to 30 days. OpenAI's page
+adds that a temporary chat does not appear in your chat history.</li>
+</ul>
+<p>A school or work account can follow different rules, and the school or employer may
+control the setting. Know which account you are signed in with.</p>
+<p><strong>Example.</strong> A student signs in to ChatGPT with a school account and cannot change the
+training setting. Reading 2 says why: &quot;By default, OpenAI does not use content
+from ChatGPT Business, Enterprise, or Edu workspaces to train its models&quot;, and &quot;workspace
+controls may limit whether you can change it&quot;. The student writes down: school account;
+setting not available; the school controls it.</p>
+<p><strong>Worked example with Gemini.</strong> Suppose I want to keep a conversation for next week.
+Does that also mean Google can use it for training? I ask Gemini for directions.</p>
+<blockquote>
+<p>I'm using Gemini in a browser on a computer with a personal account. Where can I see
+whether my chats are saved? Where do I check whether Google can use them for training?
+Show me how to look without changing anything.</p>
+</blockquote>
+<p>I try the directions. If the menu is missing, I tell Gemini which labels I see and ask
+for a different route. Then I read the controls myself. I look for History, the chat
+content setting and the auto-delete period. Here's what one student might see.</p>
+<blockquote>
+<p>Gemini, personal account. History: On. Chat content box: checked. Auto-delete: 18 months.</p>
+</blockquote>
+<p>A second student turned History off last month and writes down:</p>
+<blockquote>
+<p>Gemini, personal account. History: Off. Google's page says my chats are still saved for
+around 2 months, and reviewers can still read them. My new chats do not show up in my
+recent chats.</p>
+</blockquote>
+<p><strong>Two choices in Gemini.</strong> Uncheck the box for chat content and, by Google's page, your
+chat content is not used to train its generative AI models. History stays on, and your
+chats stay in your recent chats. Turn History off and your future chats also stop
+appearing in your recent chats: Google's help page says the recent-chats list works only
+with History on. This course asks you for screenshots or a link to your chats. If you turn
+History off, take your screenshots before you close the chat. The choice is yours.</p>
+</div></section>
+<section id="2-what-never-goes-into-a-prompt"><h2>2. What never goes into a prompt</h2><div class="prose"><p>Google's own page says it plainly: &quot;Please don't enter confidential information that you
+wouldn't want a reviewer to see or Google to use to improve our services.&quot; A setting
+lowers the risk. What you leave out removes it.</p>
+<p>Never put these in a prompt, in any app, with any setting:</p>
+<ol>
+<li>A password, a PIN, or a key to an account.</li>
+<li>Your student ID number or your Social Security number.</li>
+<li>A bank account number or a card number.</li>
+<li>Your home address or your phone number.</li>
+<li>Another person's private information: their grades, their health, their money, their
+contact details.</li>
+</ol>
+<p>At work there is a sixth:</p>
+<ol start="6">
+<li>Information about a client. The CFA Institute's Standards of Professional Conduct,
+Standard III(E), say members and candidates &quot;must keep information about current,
+former, and prospective clients confidential&quot;, with three exceptions that the standard
+lists. Its guidance says they &quot;must understand and follow their firm's electronic
+information communication and storage procedures&quot;. In a job, you ask
+which AI tools the firm allows before you paste anything. The intern in the story did
+not ask.</li>
+</ol>
+<p><strong>Worked example.</strong> A student wants help with a budget and drafts this:</p>
+<blockquote>
+<p>My student ID is 0031 55 0142 and I live at 410 Maple Street, Apt 2. My roommate Chris
+owes $3,100 on his credit card and cannot pay his half of the rent; his number is
+765-555-0199 if that helps. Our rent is $1,200 a month. How should I plan for the next
+three months if I have to cover his half?</p>
+</blockquote>
+<p>Four things come out: the student ID, the home address, Chris's debt with his name, and
+Chris's phone number. None of them helps the AI answer. What is left is the question:</p>
+<blockquote>
+<p>I share an apartment. The rent is $1,200 a month, split in half. My roommate may not be
+able to pay his half for the next three months. How should I plan to cover it?</p>
+</blockquote>
+<p>Take out who. Keep the numbers the question needs.</p>
+</div></section>
+<section id="3-a-prompt-with-context"><h2>3. A prompt with context</h2><div class="prose"><p><strong>Context</strong> is what you tell the AI, in your prompt, about you and the job. Do not mix it
+up with the context window from Week 1. The context window is the limit on how much the
+model can read. Context is what you choose to put there.</p>
+<p>Week 1 said the model predicts the next word from all the text it reads. A bare question
+gives it very little to read, so it writes the most likely answer for anyone. Tell it who
+is asking and what the answer is for, and the likely next words change.</p>
+<p>A prompt with context has four parts:</p>
+<ol>
+<li><strong>Who you are.</strong> &quot;I am a first-year finance major.&quot;</li>
+<li><strong>What you already know.</strong> &quot;I know what a dividend per share is.&quot;</li>
+<li><strong>What you want back.</strong> The length, the form, the example you want.</li>
+<li><strong>How you will check it.</strong> Ask where you can confirm what it says.</li>
+</ol>
+<p><strong>Worked example.</strong> The same question, twice.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>The prompt</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bare</td>
+<td>What is an ex-dividend date?</td>
+</tr>
+<tr>
+<td>With context</td>
+<td>I am a first-year finance major. I know what a dividend per share is. I have not learned how dividend dates work. Explain the ex-dividend date in four sentences, with one example that uses dates. Then ask me one question to check that I understood, and wait for my answer. Tell me where on a company's investor website I can check a real ex-dividend date.</td>
+</tr>
+</tbody>
+</table></div>
+<p>The bare prompt usually gets a long general answer. The second prompt asks for an answer
+at your level, at the length you set, with a question back to you and a place to check. In
+Lab 02 you send a pair like this and write down the difference you see. Check the answer
+against what you know from Lab 01: the ex-dividend date is the first day a new buyer of the
+stock does not get that dividend.</p>
+<p><strong>Set up for learning.</strong> The third part is where you set the AI up for learning. &quot;Explain
+it and then ask me a question&quot; makes you recall what you read. &quot;Give me the answer&quot; does
+not. The tutor request on this page is a prompt with context: it says who you are, what
+you know, what you want back (questions, hints, a list) and how you check (the reading and
+section for each point).</p>
+</div></section>
+<section id="4-tools-did-it-predict-or-did-it-call-a-tool"><h2>4. Tools: did it predict, or did it call a tool?</h2><div class="prose"><p>A model on its own can only predict words. A <strong>tool</strong> is a separate program the AI app can
+use to do something else. A <strong>tool call</strong> is one use of a tool by the AI. The app does
+this for you, and it usually shows you that it did.</p>
+<p>How a tool call works: the model reads your prompt and writes a request for the tool, for
+example a search query. The app runs the tool and hands the result back to the model as
+text. The model reads that text along with your prompt and predicts the answer. Anthropic's
+help page describes it this way: Claude &quot;invokes a search tool to inform and ground its
+generated responses with content from the live web&quot;.</p>
+<p>A <strong>source link</strong> is a link, in or under an answer, to a page you can open and check.
+ChatGPT and Claude call it a citation.</p>
+<p>Three tools matter this term:</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>What it does</th>
+<th>What the help pages say you see</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Web search</strong></td>
+<td>Looks up pages on the web now, so the answer can use facts from after the training cutoff</td>
+<td>ChatGPT: citations in the answer, and a <strong>Sources</strong> button or <strong>View sources</strong>. Claude: &quot;an indicator that Claude is searching the web&quot;, then citations. Gemini: a <strong>Sources</strong> button below the answer or inside it</td>
+</tr>
+<tr>
+<td>Running code</td>
+<td>The AI writes a short program and the app runs it. Used for arithmetic and data</td>
+<td>ChatGPT &quot;writes and runs Python code&quot;, and you can review the code. Claude writes and runs code in &quot;a private computing environment&quot;</td>
+</tr>
+<tr>
+<td>Reading a file</td>
+<td>You upload a file, such as a PDF or a spreadsheet, and the AI reads it</td>
+<td>ChatGPT &quot;can analyze uploaded files&quot;. In Gemini, the links under an answer can point to &quot;files you have uploaded&quot;</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Worked example: search.</strong> You ask: &quot;What was Apple's revenue for fiscal 2025? Search the
+web and show your source.&quot; Then you read the screen, in this order:</p>
+<ol>
+<li>
+<p>Look for the sign of a tool: a searching indicator, citations, or a Sources button.</p>
+<p>For ChatGPT, ask it what its screen shows while it searches the web. Check its
+answer against the table above and against your own screen.</p>
+</li>
+<li>
+<p>Open the source link.</p>
+</li>
+<li>
+<p>Find the number on that page. The known answer is $416,161 million, or $416.2 billion
+(Apple 10-K, SEC EDGAR).</p>
+</li>
+</ol>
+<p>These are two separate findings. The sign of a tool is what the screen shows: the AI
+searched. The number on the page tells you the answer matches its source. If the screen
+shows no sign of a tool, say &quot;cannot tell&quot; and say what you saw. A missing link does not
+prove that the AI predicted the answer, and a right number does not prove that it
+searched.</p>
+<p><strong>Worked example: code.</strong> You ask: &quot;Apple's revenue was $391,035 million in fiscal 2024
+and $416,161 million in fiscal 2025. Use code to compute the percent change. Show the
+code.&quot; By hand: (416,161 − 391,035) ÷ 391,035 = 25,126 ÷ 391,035 = 0.064. To
+write a decimal as a percentage, multiply it by 100: 0.064 is 6.4%. Finance and
+accounting state a change like this one as a percentage, by long convention. OpenAI's help page says the code tool &quot;enables accurate
+calculations&quot;. Without it, the model predicts the digits of the answer the way it predicts
+any other words.</p>
+<p>Code on the screen is not the same as code that ran. The model can write code, and a
+result, as plain text. Three things you may see, written from the help pages as they read
+on November 27, 2026:</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>The screen shows</th>
+<th>You write</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A code block in the answer, <code>print((416161 - 391035) / 391035 * 100)</code>, and a sentence that says the result is 6.43%. Nothing on the screen says the app ran it</td>
+<td>Code shown, cannot tell</td>
+</tr>
+<tr>
+<td>A step the app marks as run. It opens to the code and its output, 6.4255</td>
+<td>Ran code. Read the two inputs: are they the numbers you gave?</td>
+</tr>
+<tr>
+<td>A step the app marks as run, with the output and no code in view</td>
+<td>Ran code, code not shown. Open the step if you can, and read the inputs</td>
+</tr>
+</tbody>
+</table></div>
+<p>OpenAI's page says ChatGPT &quot;writes and runs Python code&quot;, and tells you to &quot;review the
+generated code, outputs, and assumptions before relying on the result&quot;. Each app marks a
+run in its own way. Look for the app's mark, and do not take the code block alone as proof.</p>
+<p><strong>Worked example: a file.</strong> Use a file of your own. Type your notes from Lab 01's dividend
+check into a document: the four ex-dividend dates of 2023 and the amount for each. Save it
+as a PDF. Ask your AI how to attach that PDF on your device. Try it and check the filename
+before sending. Then ask, “From this file only, which ex-dividend dates are in it, and
+what is the amount for each?”</p>
+<p>The answer should name your four dates and your four amounts. Open the PDF and check one
+row. A right answer does not show that the AI read the file. The sign is on the screen:
+Google's page says the links under an answer can point to &quot;files you have uploaded&quot;. A
+file is the second way to give the model text from after its training cutoff: you hand it
+the document.</p>
+<p><strong>Worked example: a page you do not understand.</strong> A finance website shows many words at
+once, and some of them you have not been taught. Open Yahoo Finance's page for Microsoft,
+the company from Lab 01: <a href="https://finance.yahoo.com/quote/MSFT/" target="_blank" rel="noopener">https://finance.yahoo.com/quote/MSFT/</a>. A table in the December 2, 2026 example had 16 rows.
+<strong>Which two entries would you need to check the yield?</strong> Look for the previous
+close and the dividend estimate. The label for the estimate is shortened in the table.</p>
+<p><img src="img/yahoo-msft-statistics.png" alt="Yahoo Finance quote for Microsoft. Previous Close is 475.46 on the left. Forward Dividend and Yield is 3.92 and 0.82 percent on the right." /></p>
+<p><em>Yahoo Finance, Microsoft (MSFT), December 2, 2026.</em> Use the same two fields
+below for the calculation. The live quote will change.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Microsoft, December 2, 2026</th>
+<th style="text-align:right">Value in the example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Previous Close</td>
+<td style="text-align:right">$475.46</td>
+</tr>
+<tr>
+<td>Forward Dividend &amp; Yield</td>
+<td style="text-align:right">$3.92 (0.82%)</td>
+</tr>
+</tbody>
+</table></div>
+<p>Say one row confuses you: &quot;Forward Dividend &amp; Yield 3.92 (0.82%)&quot;. You do not have to
+type the table out. You can hand the AI what is on your screen, in three ways:</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Way</th>
+<th>What you do</th>
+<th>What happens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A screenshot</td>
+<td>Take a picture of the part that confuses you and put it in the message box</td>
+<td>You hand the content over. The AI reads what you gave it</td>
+</tr>
+<tr>
+<td>A file</td>
+<td>Upload a file you have, as in the file example above</td>
+<td>The same: you hand the content over</td>
+</tr>
+<tr>
+<td>A link</td>
+<td>Paste the page's address into your prompt</td>
+<td>The app has to open the page itself. On a page that changes through the day, like this one, that may or may not work</td>
+</tr>
+</tbody>
+</table></div>
+<p>Ask your AI how to capture just one row on your device. Try it and check that the row
+label, both figures and their units are legible. Practice with a table you made or have permission to share. For market sites, give the link and ask about the label without copying the data. For example, “I’m a first-year finance major. What
+does Forward Dividend &amp; Yield mean here? What are the two numbers, and where can I
+check them?”</p>
+<p>Before you send a screenshot, look at what else is in it. Section 2 applies to pictures
+too. Crop it.</p>
+<p>You gave the AI a link. What on the screen tells you whether it opened that page? On
+December 2, 2026 the same question went to
+two AIs with the link only, no picture, and signed out:</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>AI</th>
+<th>What the screen showed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gemini</td>
+<td>It wrote: &quot;I cannot directly load or scrape the live Yahoo Finance quote page in real time&quot;. It gave 3.92 and &quot;About 0.82%–0.83%&quot;. Its sources were other websites</td>
+</tr>
+<tr>
+<td>ChatGPT</td>
+<td>It gave &quot;$3.92 (0.82%)&quot;, with a <strong>View sources</strong> button. The Yahoo page was among the sources</td>
+</tr>
+</tbody>
+</table></div>
+<p>Your result may differ. With a link, say what the screen shows: it opened your page, it
+used another page, or you cannot tell.</p>
+<p>A screenshot can be misread too. Whichever way you used, check one thing the AI told you
+against a source that is not an AI. Here:</p>
+<ul>
+<li>Microsoft's news release of September 15, 2026 says its board &quot;declared a quarterly
+dividend of $0.98 per share&quot;. 4 × 0.98 = 3.92.</li>
+<li>3.92 ÷ 475.46, the Previous Close in the same table, is 0.0082, or 0.82%.</li>
+<li>Yahoo's help page says the forward annual dividend rate and yield &quot;are estimates for the
+next year&quot;. So 3.92 is an estimate, and it has not been paid yet.</li>
+</ul>
+<p><strong>Three cautions.</strong></p>
+<ul>
+<li><strong>A searched answer is still written by prediction.</strong> The tool brings back pages. The
+model still writes the sentence. It can read the wrong page or the wrong year. OpenAI:
+&quot;Search results and citations can be incomplete, outdated, or incorrect. Open a cited
+source to check that it supports the answer.&quot;</li>
+<li><strong>Do not ask the AI whether it searched.</strong> Its answer about itself is also predicted.
+Read the screen.</li>
+<li><strong>A search sends your words out.</strong> OpenAI's page says ChatGPT can rewrite your question
+into search queries and send them to other search companies. Section 2 applies to tools
+too.</li>
+</ul>
+<p>What to say, from what you see:</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>You see</th>
+<th>You say</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A searching indicator, citations, or a Sources button that opens web pages</td>
+<td>It called a tool: web search. Open the source</td>
+</tr>
+<tr>
+<td>Code, with a result the app shows it ran</td>
+<td>It called a tool: it ran code. Read the inputs</td>
+</tr>
+<tr>
+<td>Your uploaded file, listed in the answer's sources</td>
+<td>It read the file. Check one fact in the file</td>
+</tr>
+<tr>
+<td>None of these, or something you cannot read either way</td>
+<td>Cannot tell. Say what you saw</td>
+</tr>
+</tbody>
+</table></div>
+<p>A missing link is not evidence that the AI predicted. A matching number is not evidence
+that it searched or read your file. The evidence of a tool is what the screen shows.</p>
+</div></section>
+<section id="5-what-this-means-for-you"><h2>5. What this means for you</h2><div class="prose"><p>Set it up before you ask. Know the setting, keep private things out, give it context, and
+read the screen for a tool. A source link is where a check starts. Week 3 teaches the full
+check: trace the number to its source and its date.</p>
+</div></section>
+<section id="words-for-this-week"><h2>Words for this week</h2><div class="prose"><div class="scroll"><table>
+<thead>
+<tr>
+<th>Word</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Setting</td>
+<td>A choice in the app that you can change</td>
+</tr>
+<tr>
+<td>Chat history</td>
+<td>The list of your past chats that the app keeps</td>
+</tr>
+<tr>
+<td>Temporary chat</td>
+<td>A chat in a separate mode that the company says it does not use to train its models (Claude: incognito chat)</td>
+</tr>
+<tr>
+<td>Context</td>
+<td>What you tell the AI, in your prompt, about you and the job</td>
+</tr>
+<tr>
+<td>Tool</td>
+<td>A separate program the AI app can use: a web search, a code runner, a file reader</td>
+</tr>
+<tr>
+<td>Tool call</td>
+<td>One use of a tool by the AI</td>
+</tr>
+<tr>
+<td>Web search</td>
+<td>The tool that looks up pages on the web</td>
+</tr>
+<tr>
+<td>Source link</td>
+<td>A link, in or under an answer, to a page you can open and check (ChatGPT, Claude: citation)</td>
+</tr>
+</tbody>
+</table></div>
+<p>Week 1's words are still in use: prompt, training, inference, training cutoff, context
+window, hallucination.</p>
+</div></section>
+<section id="before-week-3--do-these"><h2>Before Week 3 — do these</h2><div class="prose"><ol>
+<li>Study the readings with an AI tutor: two chats, one for readings 1 to 3 and one for
+readings 4 to 7. Keep a screenshot or share link for each.</li>
+<li>Finish <a href="lab-02-set-up-for-learning.html">Lab 02</a> and submit its checkout quiz in the LMS.</li>
+<li>Have the textbook. Week 3 reads its preface.</li>
+</ol>
+</div></section></main></div>
+<dialog class="player" aria-label="Video"><div class="p-top"><h2></h2><button class="p-x" type="button" aria-label="Close the video">&times;</button></div><div class="p-v"></div><div class="p-bot"><p></p><button class="btn" type="button">Close</button></div></dialog>
+<script src="../site.js"></script>
+</body></html>

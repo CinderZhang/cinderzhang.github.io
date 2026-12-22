@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Lab 03 — Build a Skill</title><link rel="icon" href="data:,"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=IBM+Plex+Mono&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" media="print" onload="this.media='all'"><link rel="stylesheet" href="../site.css"></head>
+<body>
+<header class="bar"><div class="bar-in"><a class="brand" href="../index.html">AI in Finance<span>FIN 25800</span></a><nav><a href="index.html">Week 3</a><a href="index.html#path">Your path</a></nav></div></header>
+<main class="doc"><p class="crumb"><a href="index.html">Week 3: Set Up AI for Work</a></p><h1>Lab 03 — Build a Skill</h1><div class="prose"><p><strong>Category:</strong> lab checkout.</p>
+<p><strong>Before you start.</strong> Use <a href="../resources/privacy.html">private submission or the public example</a> for the same credit. A safe file or restricted link replaces a public link. For chat evidence, default to a cropped screenshot submitted privately. Share a link only if the entire conversation is safe.</p>
+<p><strong>You arrive with:</strong> the video parts before each task. The Week 3 page, &quot;Your path&quot;, sends
+you to each task and back. Also Gemini, and your second AI: ChatGPT or Claude.
+<strong>Today's output:</strong> your own <code>SKILL.md</code>, and one number traced to its source and its date.</p>
+<p><strong>Required:</strong> write your skill and run it by pasting it into a chat. <strong>Optional, and no
+part of this lab:</strong> saving the skill in the app (Week 3 page, section 7).</p>
+<p>You run one DRIVER cycle. The page did it for Apple. You do it for Microsoft.</p>
+<p><strong>The ask.</strong> Your manager writes: &quot;Get me Microsoft's revenue for fiscal 2026. It goes in a
+client note.&quot;</p>
+<p><strong>Ask, try, verify.</strong> Write the job yourself first. In Lab 3-2, if you need help saving
+plain text, ask your AI how to do it on your device. Try it, reopen the file and
+compare the instructions with what you wrote.</p>
+<h2 id="lab-3-1-write-the-job-discover--define">Lab 3-1: Write the job: Discover &amp; Define</h2>
+<p>Keep the AI closed until step 3.</p>
+<ol>
+<li>
+<p>Open your notes. Write the job in one or two sentences. Use the worked example on the
+Week 3 page, section 1, as the model. Your job must say: which number, which company,
+which period, the units, where the number should come from, and how you will check it.</p>
+</li>
+<li>
+<p>Under the job, write two lists: <strong>What I know</strong> and <strong>What I do not know</strong>.</p>
+</li>
+<li>
+<p>Now open <a href="https://gemini.google.com/" target="_blank" rel="noopener">Gemini</a> and start a new chat. Ask one lookup
+question from your second list. If you have no question, use this one:</p>
+<blockquote>
+<p>On what date did Microsoft's fiscal year 2026 end? Answer in one sentence and show
+your source.</p>
+</blockquote>
+</li>
+<li>
+<p>Treat the answer as unchecked. You read the date yourself in &quot;Trace the number&quot;. If the
+answer changes your written job, mark the change so you can check it there.</p>
+</li>
+</ol>
+<div class="backbar"><p>Lab 3-1 ends here.</p><button class="btn go" type="button" data-labdone="lab-3-1" data-week="w03">I finished Lab 3-1. Back to the path</button></div>
+<h2 id="lab-3-2-write-the-skill-represent">Lab 3-2: Write the skill: Represent</h2>
+<p>Your skill is your own number check. It is the plan the AI will follow.</p>
+<ol>
+<li>
+<p>Ask your AI how to save plain text on your device and try it. A notes app or a
+Google Doc is fine for this lab. Reopen your draft and check that the lines and
+headings are intact.</p>
+</li>
+<li>
+<p>Type your skill. Type it yourself; do not copy the one on the Week 3 page.
+Ready-made skills exist (Week 3 page, section 5). You write your own this week so
+that you can read one and check one. Use this
+skeleton:</p>
+<pre><code>---
+name:
+description:
+---
+
+# (a title)
+
+(your numbered steps)
+
+## Mistakes to avoid
+
+(your list)
+</code></pre>
+</li>
+<li>
+<p>Your skill must do three things, in your own words:</p>
+<ul>
+<li>make the AI restate the job before it starts, and ask if something is missing;</li>
+<li>make the AI give every number with its period, its source and its as-of date;</li>
+<li>tell the AI what to write when it cannot find a source.</li>
+</ul>
+</li>
+<li>
+<p>Add one mistake to avoid that fits this job. Think about what you learned in &quot;Write the
+job&quot;.</p>
+</li>
+<li>
+<p>Check the top block: the name uses lowercase letters, numbers and hyphens only; the
+description says what the skill does and when to use it, in under 200 characters (the
+course's limit; the Week 3 page, section 5, says why).</p>
+</li>
+<li>
+<p>Save the file as <code>SKILL.md</code>. Markdown is plain text. Check the full filename and
+reopen the file to make sure the headings are intact. If the editor added <code>.txt</code>,
+ask how to keep the <code>.md</code> extension on this device. Keep the text and continue
+even if you need to fix the filename later.</p>
+</li>
+</ol>
+<h2 id="lab-3-2-run-it-implement">Lab 3-2: Run it: Implement</h2>
+<ol>
+<li>
+<p>In Gemini, start a new chat.</p>
+</li>
+<li>
+<p>Type this line, paste your whole skill under it, and send:</p>
+<blockquote>
+<p>Follow the skill below for the rest of this chat. Reply &quot;Ready&quot; when you have read it.</p>
+</blockquote>
+</li>
+<li>
+<p>When it replies &quot;Ready&quot;, send your written job. If it answers before it says &quot;Ready&quot;,
+or skips a rule, send: &quot;Follow the skill. Start again at step 1.&quot; If it says it cannot
+search the web, ask it to search the web. If it still cannot, find the 10-K yourself
+first (steps 1 to 3 of &quot;Trace the number&quot;), paste its link under your job, and send.
+Say in your checkout that you gave the link.</p>
+</li>
+<li>
+<p>Write down four things from the answer: the number with its units, the period, the
+source and the as-of date. If the AI left one out, write &quot;missing&quot;. Do not fix the skill
+yet.</p>
+</li>
+<li>
+<p>Write down whether the AI restated the job before it answered.</p>
+</li>
+</ol>
+<div class="backbar"><p>Lab 3-2 ends here.</p><button class="btn go" type="button" data-labdone="lab-3-2" data-week="w03">I finished Lab 3-2. Back to the path</button></div>
+<h2 id="lab-3-3-trace-the-number-validate">Lab 3-3: Trace the number: Validate</h2>
+<p>Close the chat window, or put it out of sight. You find the number yourself.</p>
+<ol>
+<li>Open <a href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000789019&amp;type=10-K" target="_blank" rel="noopener">Microsoft’s 10-K filings on SEC EDGAR</a>.
+Check that the company is Microsoft Corp (MSFT).</li>
+<li>In the list of filings, find the form type <strong>10-K</strong> for the fiscal year in your written
+job. Write down its filing date.</li>
+<li>Open the 10-K document.</li>
+<li>Search within the filing for <code>Total revenue</code>.</li>
+<li>Find the table with three columns of years. Read the &quot;Total revenue&quot; row for your fiscal
+year. Read the table's heading for the units.</li>
+<li>Write your traced number in four parts: the number with units, the period, the source,
+the as-of date.</li>
+<li>Compare your four parts with the AI's. For each part, write &quot;matched&quot;, &quot;did not match&quot;
+or &quot;missing&quot;.</li>
+</ol>
+<p><strong>Known answer.</strong> $331,839 million ($331.8 billion). Period: the fiscal year ended June 30,
+2026. Source: Microsoft's Form 10-K for fiscal 2026, SEC EDGAR. As-of date: July 29, 2026,
+the filing date. $331.8 billion is $331,839 million rounded to one decimal place, so count
+the two as a match. A matching number is one part of four: if the AI's period, source or
+as-of date is wrong, that part did not match. If the AI gave June 30, 2026 as the as-of
+date, it gave the end of the period. The as-of date of a 10-K is its filing date (Week 3
+page, section 4), so that part did not match.</p>
+<p>If your AI gave $281,724 million, it gave fiscal 2025. If it gave $245,122 million, it gave
+fiscal 2024. Those are the next two columns of the same table.</p>
+<h2 id="lab-3-3-make-it-better-evolve">Lab 3-3: Make it better: Evolve</h2>
+<ol>
+<li>Look at what the check showed. Did the AI skip the as-of date, or give the end of the
+period as the as-of date? Give a news site as the
+source? Mix up the fiscal year? Answer before restating the job?</li>
+<li>Change or add one line in your skill to prevent that next time. If nothing went wrong,
+add one line that would make the answer easier to check.</li>
+<li>Open your second AI, <a href="https://chatgpt.com/" target="_blank" rel="noopener">ChatGPT</a> or <a href="https://claude.ai/" target="_blank" rel="noopener">Claude</a>.
+Start a new chat. Run the changed skill the same way: the &quot;Follow the skill below&quot; line,
+your skill, then your written job.</li>
+<li>Write down whether the second AI's answer has all four parts, and whether each part
+matches your trace.</li>
+<li>Save your changed <code>SKILL.md</code>.</li>
+</ol>
+<h2 id="lab-3-3-reflect">Lab 3-3: Reflect</h2>
+<p>Close both chats. Write three sentences in your own words. They are this week's Reflect in
+your learning record, and they go in the checkout:</p>
+<ol>
+<li>What does the number mean?</li>
+<li>Where did the AI do the work, and where did your own judgment step in?</li>
+<li>What surprised you, or what would you do differently next time?</li>
+</ol>
+<div class="backbar"><p>Lab 3-3 ends here.</p><button class="btn go" type="button" data-labdone="lab-3-3" data-week="w03">I finished Lab 3-3. Back to the path</button></div>
+<h2 id="minimum-to-submit">Minimum to submit</h2>
+<p><strong>For 10 points, include checkout evidence from 1–7.</strong> Include the written job, skill text, traced result, second AI comparison, your own Reflect and the two kinds of chat evidence. If time is short, test the current skill with the second AI and record that in item 2.</p>
+<p>You can refine the skill further after the lab. Only the minimum above determines the lab points. Use the <a href="../resources/privacy.html">same-credit private route</a> for any file or link. See <a href="../resources/grading.html">all lab minimums</a>.</p>
+<h2 id="checkout">Checkout</h2>
+<p>The LMS checkout quiz for Lab 03 has two questions. Q1 asks which AI tools you used. Put
+these in Q2:</p>
+<ol>
+<li>Your written job.</li>
+<li>Your <code>SKILL.md</code> text, pasted in full: the changed version, with the line you changed
+marked.</li>
+<li>The AI's four parts (number with units, period, source, as-of date) and your own traced
+number in four parts. For each part: &quot;matched&quot;, &quot;did not match&quot; or &quot;missing&quot;.</li>
+<li>One sentence on the second AI. <em>(The shape: &quot;[ChatGPT / Claude] gave
+[all four parts / these parts: ...], and [each part matched / these parts did not
+match] my trace.&quot;)</em></li>
+<li>Your three Reflect sentences.</li>
+<li>A screenshot of the Gemini chat from &quot;Run it&quot;, or a link to it. The same for the second
+AI's chat from &quot;Make it better&quot;. Use <strong>Share</strong> if your chat app has it and you choose to
+share a link. To take a screenshot on Windows, press Win + Shift + S. On a Mac, press
+Command + Shift + 4.</li>
+<li>A screenshot or share link for each of the two AI tutor chats (Week 3 page, &quot;Study the
+readings with an AI tutor&quot;).</li>
+</ol>
+</div></main>
+<dialog class="player" aria-label="Video"><div class="p-top"><h2></h2><button class="p-x" type="button" aria-label="Close the video">&times;</button></div><div class="p-v"></div><div class="p-bot"><p></p><button class="btn" type="button">Close</button></div></dialog>
+<script src="../site.js"></script>
+</body></html>
